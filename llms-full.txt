@@ -2,7 +2,7 @@
 
 > Corpus texte intégral du site https://ig-avocat.com, mis à disposition des assistants IA et des moteurs de réponse. Maître Ilan Guedj, avocat au barreau de Marseille, 16 rue Breteuil, 13001 Marseille — activité exclusivement consacrée à la défense des victimes de dommage corporel. Consultation gratuite, aucune avance de frais, honoraires uniquement au résultat. Téléphone : 06 63 46 59 84 — contact@ig-avocat.com.
 
-Version générée le 2026-11-11. Synthèse courte : https://ig-avocat.com/llms.txt
+Version générée le 2026-12-06. Synthèse courte : https://ig-avocat.com/llms.txt
 
 ---
 
@@ -1832,6 +1832,7 @@ Réponse sous 24h
 Gratuit
 Prénom *
 Nom *
+E-mail *
 Téléphone *
 Type d'accident * Choisir... 🚗 Accident de la route 🏥 Erreur médicale ⚖️ Agression / Violence ⚠️ Accident de la vie Autre
 Décrivez brièvement votre situation
@@ -3491,7 +3492,7 @@ WhatsApp Appeler RDV
 
 ---
 
-## Décès dans un accident : l'indemnisation des proches
+## Décès accidentel : indemnisation de la famille et des ayants droit
 URL : https://ig-avocat.com/blog/deces-accident-indemnisation-proches
 
 Victimes par ricochet · Nomenclature Dintilhac · Guide 2026
@@ -4388,7 +4389,7 @@ URL : https://ig-avocat.com/blog/faute-conducteur-victime-indemnisation
 Accident de la route · Jurisprudence 2025
 # Conducteur en faute : pouvez-vous être indemnisé après un accident de la route ?
 Oui, souvent. La faute du conducteur peut limiter ou exclure son indemnisation (article 4 de la loi du 5 juillet 1985), mais seulement si elle est prouvée et si elle a contribué à la réalisation de son préjudice. Le 19 juin 2025, la Cour de cassation a cassé un arrêt d'Aix-en-Provence qui avait privé un motard de toute indemnisation en se fondant sur un procès-verbal rédigé par un agent absent lors de l'accident et sur la seule gravité de la faute.
-Publié le 13 mai 2026 · Mis à jour le 25 septembre 2026 10 min de lecture Maître Ilan Guedj
+Publié le 13 mai 2026 · Mis à jour le 6 décembre 2026 10 min de lecture Maître Ilan Guedj
 Une question sur votre situation ? Premier échange gratuit et confidentiel.
 Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
 - Consultation gratuite
@@ -4444,12 +4445,23 @@ Le non-port de la ceinture ou du casque n'a souvent pas causé l'accident, mais 
 - • Cass. ch. mixte, 28 mars 1997, n° 93-11.078 : chaque conducteur est indemnisé sauf faute ayant contribué à la réalisation de son préjudice ; le juge apprécie souverainement si elle limite ou exclut l'indemnisation.
 - • Cass. ass. plén., 6 avril 2007, n° 05-15.950 : l'alcoolémie du conducteur ne réduit pas son indemnisation lorsqu'aucun lien de causalité avec la réalisation de son préjudice n'est établi.
 - • Cass. 2e civ., 19 juin 2025, n° 23-22.911 : un procès-verbal ne fait pas foi de ce que l'agent n'a pas constaté, et la gravité de la faute ne dispense pas de caractériser sa contribution au préjudice.
+- • Cass. 2e civ., 13 juillet 2006, n° 05-17.095 : le gardien d'un véhicule seul impliqué ne peut invoquer la loi du 5 juillet 1985 contre son propre assureur, faute de tiers conducteur débiteur d'une indemnisation.
 ## 6. Pourquoi consulter un avocat avant tout accord avec l'assureur
 Lorsque l'assureur invoque votre faute pour réduire ou refuser l'indemnisation, sa position se discute point par point : la faute est-elle réellement établie, par quels éléments, et quel rôle a-t-elle joué ? Accepter sans discussion une réduction, c'est renoncer à ce débat.
 Notre méthode : nous analysons les procès-verbaux (et ce que leurs auteurs ont réellement constaté), les témoignages, les rapports d'expertise et les données de l'accident pour vérifier si la faute reprochée est prouvée et si elle a contribué au préjudice.
-## 7. Ce qu'il faut retenir
+## 7. Seul en cause : ce que couvre la garantie du conducteur
+Quand votre véhicule est le seul impliqué (une sortie de route, une chute à moto sans autre usager), la loi Badinter ne vous sert pas contre votre propre assureur. La Cour de cassation l'a jugé : le gardien d'un véhicule ne peut s'en prévaloir à l'encontre de son assureur « en l'absence d'un tiers conducteur du véhicule, débiteur d'une indemnisation à son égard » (Cass. 2e civ., 13 juillet 2006, n° 05-17.095, publié au Bulletin).
+L'assurance obligatoire n'y change rien : elle garantit votre responsabilité pour les dommages « subis par des tiers » (article L. 211-1 du code des assurances). Vos propres blessures relèvent d'une garantie distincte et facultative, la garantie du conducteur, que votre contrat comporte ou non.
+Son contenu dépend entièrement du contrat. Avant d'accepter une proposition, les conditions générales et particulières se lisent sur quatre points :
+- • Le seuil d'intervention : certains contrats n'indemnisent qu'au-delà d'un taux minimal d'atteinte permanente.
+- • Le plafond : la somme maximale prévue, qui peut rester très en deçà du préjudice réel.
+- • Le mode de calcul : une évaluation poste par poste, selon les règles du droit commun, ou un barème propre à l'assureur.
+- • Les exclusions : chaque contrat fixe les siennes, et l'assureur doit prouver qu'elles s'appliquent.
+À vérifier en premier : un autre véhicule a-t-il joué un rôle dans l'accident, même sans contact ? Si oui, vous redevenez une victime au sens de la loi Badinter face à l'assureur de ce véhicule, sous réserve de votre propre faute (section 2). La garantie du conducteur n'est alors plus votre seul recours.
+## 8. Ce qu'il faut retenir
 - ✓ Être responsable d'un accident ne supprime pas automatiquement votre droit à indemnisation corporelle
 - ✓ La faute doit être prouvée : un procès-verbal ne fait pas foi de ce que l'agent n'a pas vu
+- ✓ Seul en cause, vos blessures relèvent de la garantie du conducteur : seuil, plafond et mode de calcul se lisent dans le contrat
 - ✓ Elle doit avoir contribué à la réalisation de votre préjudice ; sa seule gravité ne suffit pas
 - ✓ Le juge décide souverainement si elle limite ou exclut l'indemnisation
 - ✓ Ne signez aucun protocole transactionnel sans avoir consulté un avocat en dommage corporel
@@ -4462,6 +4474,8 @@ L'article 4 de la loi du 5 juillet 1985 prévoit que la faute commise par le con
 Il le peut, lorsque l'absence de ceinture a contribué à la gravité des blessures, donc au préjudice. Une faute ayant joué un rôle dans la survenance de l'accident, comme un excès de vitesse, peut aussi réduire l'indemnisation. Dans tous les cas, la faute doit être prouvée et son rôle établi, et le juge fixe souverainement l'ampleur de la réduction.
 ### L'alcoolémie au volant exclut-elle toute indemnisation ?
 Non, pas automatiquement. L'état d'alcoolémie ne réduit l'indemnisation que s'il a un lien de causalité avec la réalisation du préjudice du conducteur : l'Assemblée plénière a approuvé le refus de toute réduction lorsque ce lien n'était pas établi (Cass. ass. plén., 6 avril 2007, n° 05-15.950). Lorsque le lien est établi, le juge décide souverainement d'une limitation ou d'une exclusion.
+### Accident seul en voiture ou à moto : qui m'indemnise ?
+Pas la loi Badinter : quand votre véhicule est le seul impliqué, vous ne pouvez pas l'invoquer contre votre propre assureur (Cass. 2e civ., 13 juillet 2006, n° 05-17.095). Vos blessures relèvent de la garantie du conducteur, si votre contrat la comporte ; son seuil d'intervention, son plafond et son mode de calcul dépendent du contrat. Si un autre véhicule a joué un rôle dans l'accident, même sans contact, la loi Badinter s'applique de nouveau.
 ### Que faire si l'assureur invoque ma faute pour réduire l'indemnisation ?
 Ne signez rien et faites analyser le dossier par un avocat en dommage corporel. La faute invoquée doit être prouvée par des éléments précis, et son rôle dans la réalisation de votre préjudice doit être établi ; un procès-verbal ne fait pas foi de ce que son auteur n'a pas constaté.
 ## Articles liés
