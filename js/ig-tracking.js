@@ -6,13 +6,14 @@
  *   clic_telephone      clic sur un lien tel:            (+ emplacement) — historique GTM / Ads
  *   clic_whatsapp       clic sur un lien WhatsApp        (+ emplacement) — historique GTM / Ads
  *   clic_calendly       ouverture du module Calendly     (+ emplacement) — intention, pas une conversion
+ *   clic_dossier_en_ligne  clic vers la création d'un dossier sur espace.ig-avocat.com (?creation=1)
  *   calendly_rdv        rendez-vous Calendly CONFIRMÉ (postMessage calendly.event_scheduled)
  *   form_submit         poussé par contact.html, après réponse OK de Formspree
  *   lead_magnet_submit  poussé par index.html, après réponse OK de Formspree
  *   exit_popup_cta      poussé par la popup de sortie (index.html), inchangé
  *
  * Événements GA4 (mêmes clics, noms à déclarer comme événements clés) :
- *   click_phone, click_whatsapp, click_email, generate_lead
+ *   click_phone, click_whatsapp, click_email, generate_lead, click_dossier_en_ligne
  *   paramètres : page_path, link_location (header | footer | corps | bouton flottant)
  *   generate_lead ajoute form_id. Poussés en objets dataLayer (pas un second
  *   gtag('event'), qui doublerait). Aucun cookie n'est posé ici : le Consent Mode
@@ -118,6 +119,7 @@
     if (href.indexOf('tel:') === 0) return 'tel';
     if (href.indexOf('mailto:') === 0) return 'email';
     if (/(^|\/\/)(wa\.me|api\.whatsapp\.com|web\.whatsapp\.com)\b|^whatsapp:/.test(href)) return 'whatsapp';
+    if (/^https:\/\/espace\.ig-avocat\.com\//.test(href) && /[?&]creation=1\b/.test(href)) return 'dossier';
     if (el.hasAttribute('data-calendly') || href.indexOf('calendly.com') !== -1 ||
         /initPopupWidget/.test(el.getAttribute('onclick') || '')) return 'calendly';
     return '';
@@ -170,6 +172,9 @@
       sendGa4('click_whatsapp', { link_location: where });
     } else if (kind === 'email') {
       sendGa4('click_email', { link_location: where });
+    } else if (kind === 'dossier') {
+      push('clic_dossier_en_ligne', { emplacement: place });
+      sendGa4('click_dossier_en_ligne', { link_location: where });
     } else if (kind === 'calendly') {
       lastCalendlyPlace = place;
       push('clic_calendly', { emplacement: place });

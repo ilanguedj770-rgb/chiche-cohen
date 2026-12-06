@@ -36,6 +36,7 @@ Le même script pousse aussi dans le dataLayer (le canal déjà utilisé par GTM
 | `click_whatsapp` | clic sur un lien `wa.me` | idem | — |
 | `click_email` | clic sur un lien `mailto:` | idem | — |
 | `generate_lead` | formulaire de contact Formspree envoyé avec succès (`#contact-form`) | emplacement du formulaire (en pratique `corps`) | `form_id` (`contact-form`) |
+| `click_dossier_en_ligne` | clic vers la création d'un dossier sur `espace.ig-avocat.com` (lien contenant `?creation=1`) ; aussi poussé sous le nom historique `clic_dossier_en_ligne` | `header`, `footer`, `corps` ou `bouton flottant` | — |
 
 `header` regroupe l'en-tête et le menu mobile. `bouton flottant` regroupe la barre fixe mobile et le bouton WhatsApp desktop. Tout le reste (hero, milieu, fin de page, barre latérale) est `corps`.
 
@@ -47,7 +48,7 @@ Le guide gratuit (`lead_magnet_submit`) n'est pas un `generate_lead` : ce n'est 
 
 Les clics téléphone et WhatsApp envoient **aussi** `clic_telephone` et `clic_whatsapp`. Le succès du formulaire envoie **aussi** `form_submit`. Si le conteneur GTM-WP82S37T a déjà une balise GA4 sur ces noms historiques, elle comptera deux fois la même action dès qu'une balise écoutera `click_phone`, `click_whatsapp` ou `generate_lead`.
 
-À faire dans GTM, une seule fois : une balise GA4 « Événement » par nom clé (`click_phone`, `click_whatsapp`, `click_email`, `generate_lead`), paramètres `page_path`, `link_location` et `form_id`. Ne pas laisser en plus une balise GA4 sur `clic_telephone`, `clic_whatsapp` ou `form_submit`. Les balises Google Ads branchées sur les noms historiques, si elles existent déjà, peuvent rester : ce ne sont pas des événements GA4. `clic_calendly` ne doit pas être un événement clé.
+À faire dans GTM, une seule fois : une balise GA4 « Événement » par nom clé (`click_phone`, `click_whatsapp`, `click_email`, `generate_lead`, `click_dossier_en_ligne`), paramètres `page_path`, `link_location` et `form_id`. Ne pas laisser en plus une balise GA4 sur `clic_telephone`, `clic_whatsapp` ou `form_submit`. Les balises Google Ads branchées sur les noms historiques, si elles existent déjà, peuvent rester : ce ne sont pas des événements GA4. `clic_calendly` ne doit pas être un événement clé.
 
 ## Garde-fous contre les doublons
 - Un seul écouteur de clic pour tout le site ; le script ne s'exécute qu'une fois même s'il est inclus deux fois.
