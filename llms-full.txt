@@ -2,7 +2,7 @@
 
 > Corpus texte intégral du site https://ig-avocat.com, mis à disposition des assistants IA et des moteurs de réponse. Maître Ilan Guedj, avocat au barreau de Marseille, 16 rue Breteuil, 13001 Marseille — activité exclusivement consacrée à la défense des victimes de dommage corporel. Consultation gratuite, aucune avance de frais, honoraires uniquement au résultat. Téléphone : 06 63 46 59 84 — contact@ig-avocat.com.
 
-Version générée le 2026-12-06. Synthèse courte : https://ig-avocat.com/llms.txt
+Version générée le 2026-12-09. Synthèse courte : https://ig-avocat.com/llms.txt
 
 ---
 
@@ -10,7 +10,7 @@ Version générée le 2026-12-06. Synthèse courte : https://ig-avocat.com/llms.
 
 ---
 
-## Avocat Dommage Corporel Marseille | Maître Ilan Guedj
+## Avocat dommage corporel Marseille | Ilan Guedj, 0 € d'avance
 URL : https://ig-avocat.com/
 
 Avocat en dommage corporel à Marseille
@@ -516,6 +516,8 @@ Combien pour un accident corporel ?
 Montants réels et postes de préjudice
 Refuser l'offre de son assurance ?
 Procédure et délais légaux pour contester
+Les étapes de l'indemnisation
+De la déclaration à l'offre définitive, délais légaux
 Expertise
 Préparer son expertise médicale
 Les 15 jours qui décident de l'indemnisation
@@ -2673,6 +2675,8 @@ Oui. Le Fonds de garantie des assurances obligatoires de dommages (FGAO) intervi
 ### Faut-il un avocat ?
 Ce n'est pas une obligation légale. Mais le code des assurances impose à l'assureur de rappeler à la victime qu'elle peut se faire assister d'un avocat, et du médecin de son choix lors de l'examen médical : si le législateur a prévu ce rappel, c'est que le déséquilibre est réel. En face, l'assureur dispose de juristes qui traitent ce contentieux tous les jours, et le médecin qui vous examine est mandaté et rémunéré par lui. L'accompagnement pèse surtout à deux moments : l'expertise médicale, qui fixe les bases chiffrées sur lesquelles tout le reste sera calculé et dont ce qui n'est pas relevé ne sera pas indemnisé ; et la discussion des postes qui se projettent sur des décennies — assistance par tierce personne, incidence professionnelle, frais futurs, aménagement du logement ou du véhicule. Ce sont ceux qu'une victime seule ne pense pas à réclamer, et qu'une transaction signée referme définitivement. Être accompagné, et l'être avant la première expertise, est donc très important.
 ## Articles liés
+Déroulement
+Les étapes de l'indemnisation, de la déclaration à l'offre définitive
 Moto
 Accident de moto : quelle indemnisation pour le motard ?
 Carambolage
@@ -4222,6 +4226,129 @@ Erreur médicale — Agissez
 Face au corps médical,
 ## vous avez besoin d'un avocat
 Le droit médical est complexe. Le cabinet ILAN GUEDJ, qui intervient en erreur médicale, analyse votre situation gratuitement et vous oriente vers la procédure la plus adaptée.
+Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
+- Consultation gratuite
+- 0 € d'avance de frais
+- Honoraires au résultat
+- Réponse rapide
+Vous préférez écrire ? Formulaire de contact
+WhatsApp Appeler RDV
+
+---
+
+## Étapes de l'indemnisation après un accident de la route
+URL : https://ig-avocat.com/blog/etapes-indemnisation-accident-route
+
+Accident de la route
+# Les étapes de l'indemnisation après un accident de la route
+Publié le 9 décembre 2026 9 min de lecture Maître Ilan Guedj
+Une question sur votre situation ? Premier échange gratuit et confidentiel.
+Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
+- Consultation gratuite
+- 0 € d'avance de frais
+- Honoraires au résultat
+- Réponse rapide
+Accident de la route ? Ouvrez votre dossier en ligne.
+15 minutes depuis votre téléphone, convention signée en ligne, réponse de Maître Guedj en moins de 3 heures (jours ouvrés).
+Ouvrir mon dossier en ligne
+Après un accident de la circulation, l'indemnisation d'une victime blessée suit des étapes précises, encadrées par la loi du 5 juillet 1985 (loi Badinter) et le code des assurances : demande d'indemnisation, soins et provision, expertise médicale, consolidation, offre définitive, puis transaction ou procédure judiciaire. L'assureur du véhicule impliqué doit en principe présenter une offre dans les huit mois de l'accident, puis une offre définitive dans les cinq mois suivant la date à laquelle il est informé de la consolidation. L'action en justice se prescrit par dix ans à compter de la consolidation. La durée totale dépend surtout de la gravité des séquelles.
+Vous avez été blessé dans un accident de la route et vous ne savez pas ce qui vous attend ? Ce guide décrit, dans l'ordre, les étapes d'un dossier d'indemnisation, les délais que la loi impose à l'assureur et les moments où votre décision compte. Il complète nos articles sur qui est indemnisé après un accident de la route et sur les gestes à accomplir juste après l'accident : ici, on regarde ce qui se passe ensuite, mois après mois.
+Ces règles concernent les accidents de la circulation impliquant un véhicule terrestre à moteur. Ce guide informe ; il ne remplace pas l'analyse de votre dossier.
+## Le parcours en bref
+- Déclaration du sinistre et demande d'indemnisation.
+- Soins, provision éventuelle, offre provisionnelle (huit mois au plus).
+- Expertise médicale.
+- Consolidation de votre état de santé.
+- Offre définitive de l'assureur (cinq mois après l'information sur la consolidation).
+- Vérification des postes de préjudice.
+- Transaction ou procédure judiciaire.
+- Prescription : dix ans à compter de la consolidation.
+## Étape 1 : déclarer l'accident et demander l'indemnisation
+Avertissez votre propre assureur dès que vous avez connaissance du sinistre, et au plus tard dans le délai fixé par votre contrat, qui ne peut pas être inférieur à cinq jours ouvrés (article L. 113-2 du code des assurances).
+La demande d'indemnisation de votre dommage corporel se dirige vers l'assureur du véhicule impliqué. La loi de 1985 retient la notion de véhicule « impliqué », plus large que celle de véhicule « responsable » : la discussion porte donc rarement sur le principe d'une indemnisation, et bien plus souvent sur son montant.
+Conservez une trace datée de chaque courrier, de préférence en recommandé : plusieurs délais légaux courent à partir de la demande ou de l'information donnée à l'assureur. Dans sa première correspondance, l'assureur doit aussi vous informer que vous pouvez obtenir copie du procès-verbal d'enquête et vous faire assister d'un avocat et, en cas d'examen médical, d'un médecin de votre choix (article L. 211-10).
+Vous pouvez aussi ouvrir votre dossier en ligne : une quinzaine de minutes depuis votre téléphone, sans avance de frais.
+## Étape 2 : soins, provision et offre provisionnelle
+Pendant les soins, gardez tous les justificatifs : comptes rendus, ordonnances, arrêts de travail, factures, frais de transport. L'article L. 211-9 du code des assurances fixe trois échéances à l'assureur :
+- → trois mois à compter de votre demande : offre motivée si la responsabilité n'est pas contestée et le dommage entièrement chiffré ; sinon, réponse motivée ;
+- → huit mois à compter de l'accident : une offre d'indemnité doit être faite à la victime atteinte dans sa personne ;
+- → cinq mois après l'information sur la consolidation : offre définitive (étape 5).
+L'offre des huit mois peut être provisionnelle lorsque l'assureur n'a pas été informé de la consolidation dans les trois mois de l'accident : elle ne clôt pas le dossier. Le délai le plus favorable à la victime s'applique. Si l'assureur tarde alors que son obligation n'est pas sérieusement contestable, le juge des référés peut lui ordonner de verser une provision (article 835 du code de procédure civile).
+À noter : une offre dans les délais n'est pas forcément complète, elle doit comprendre tous les éléments indemnisables du préjudice. Si elle n'est pas faite à temps, l'indemnité produit intérêt au double du taux légal (article L. 211-13), pénalité que le juge peut réduire pour des circonstances non imputables à l'assureur.
+## Étape 3 : l'expertise médicale
+C'est l'étape qui pèse le plus sur le résultat : l'expert décrit vos blessures, la durée de votre incapacité, vos séquelles et leur retentissement sur votre vie quotidienne et professionnelle. L'indemnisation s'appuie sur son rapport.
+L'expertise est souvent d'abord amiable, réalisée par un médecin mandaté par l'assureur. Vous avez le droit de vous y faire assister par un médecin de votre choix, souvent appelé médecin-recours ou médecin-conseil de victime : il prépare avec vous la liste de vos difficultés et discute les conclusions. Si l'état de la victime est sérieux ou si l'expertise amiable ne convient pas, une expertise judiciaire, contradictoire et confiée à un expert désigné par le tribunal, peut être demandée. Voir nos articles sur l'expertise médicale et le médecin-recours.
+Avant l'expertise : rassemblez vos pièces médicales, notez vos gênes dans un journal, ne minimisez rien, et ne vous présentez pas seul si les séquelles sont importantes.
+## Étape 4 : la consolidation
+La consolidation est le moment où votre état se stabilise : les lésions se fixent et prennent un caractère permanent, un traitement actif n'étant plus nécessaire pour les améliorer. Ce n'est pas la guérison. Elle est fixée médicalement, par l'expert, non par l'assureur.
+Elle compte doublement : elle sépare les préjudices temporaires des préjudices permanents, et elle fait courir le délai de l'offre définitive et celui de la prescription. L'assureur doit en être informé, de préférence par écrit avec le rapport d'expertise. Pour un enfant, la consolidation peut attendre la fin de la croissance ; pour une atteinte grave, plusieurs années. Une aggravation ultérieure peut justifier de rouvrir le dossier.
+## Étape 5 : l'offre définitive
+L'assureur doit présenter l'offre définitive dans les cinq mois suivant la date à laquelle il a été informé de la consolidation (article L. 211-9). Vous n'êtes jamais obligé de l'accepter : vous pouvez la discuter, demander un complément ou la refuser. Notre article Faut-il accepter l'offre d'indemnisation de son assurance ? vous aide à l'examiner.
+Vous ne savez pas à quelle étape en est votre dossier ?
+Faites le point gratuitement : un avocat qui défend uniquement les victimes vous explique les prochaines échéances.
+Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
+- Consultation gratuite
+- 0 € d'avance de frais
+- Honoraires au résultat
+- Réponse rapide
+Vous préférez écrire ? Formulaire de contact
+## Étape 6 : vérifier les postes de préjudice (nomenclature Dintilhac)
+Assureurs et juges se servent de la nomenclature Dintilhac, un classement sans valeur contraignante mais devenu la grille commune. Elle distingue les préjudices patrimoniaux (financiers) et extrapatrimoniaux (personnels), temporaires ou permanents :
+- → avant consolidation : dépenses de santé, frais divers, pertes de gains, déficit fonctionnel temporaire, souffrances endurées, préjudice esthétique temporaire ;
+- → après consolidation : dépenses de santé futures, aide d'une tierce personne, adaptation du logement ou du véhicule, pertes de gains futurs, incidence professionnelle, déficit fonctionnel permanent, préjudice esthétique permanent, préjudice d'agrément, préjudice sexuel.
+Un rapport remis à la Cour de cassation le 2 novembre 2026 propose de la réviser ; voir la révision de la nomenclature. Contrôlez que chaque poste pertinent figure dans l'offre, et comment sont traitées les sommes déjà versées par la Sécurité sociale ou votre mutuelle, dont le recours s'exerce poste par poste (articles 28 et suivants de la loi de 1985). Aucun barème ne donne un montant à l'avance : voir comment se calcule l'indemnisation.
+## Étape 7 : transaction ou procédure judiciaire
+La transaction. Vous acceptez l'offre, éventuellement améliorée : c'est un contrat qui met fin à la contestation (article 2044 du code civil). Vous pouvez la dénoncer par lettre recommandée, ou envoi recommandé électronique avec avis de réception, dans les quinze jours de sa conclusion ; toute clause par laquelle vous y renonceriez est nulle (article L. 211-16). Pour un mineur ou un majeur en tutelle, la transaction doit être autorisée par le juge des tutelles ou le conseil de famille (article L. 211-15).
+La procédure judiciaire. Faute d'accord, vous pouvez saisir le tribunal judiciaire, qui fixe l'indemnisation poste par poste. Si l'offre de l'assureur était manifestement insuffisante, le juge le condamne à verser au fonds de garantie une somme au plus égale à 15 % de l'indemnité allouée (article L. 211-14), sans préjudice des dommages et intérêts dus à la victime. Cette voie est plus longue : elle se choisit en connaissance de cause.
+## Étape 8 : la prescription
+L'action en responsabilité pour dommage corporel, engagée par la victime directe ou indirecte, se prescrit par dix ans à compter de la consolidation du dommage initial ou aggravé (article 2226 du code civil). Le délai ne court donc pas de l'accident. Ne le confondez pas avec les délais de l'assureur : ceux-ci s'imposent à lui, la prescription s'impose à vous. Une demande en justice l'interrompt (article 2241). Détails dans les délais de prescription.
+## Combien de temps dure une indemnisation ?
+Aucune durée ne peut être garantie. Les délais de trois, huit et cinq mois sont des maximums imposés à l'assureur pour présenter une offre, pas la durée du dossier. En pratique, tout dépend de la date de consolidation : quelques mois pour une blessure sans séquelle durable, plusieurs années pour une atteinte grave, auxquels s'ajoutent les expertises et, le cas échéant, le calendrier du tribunal.
+## À Marseille et dans les Bouches-du-Rhône
+Pour une victime de Marseille ou du département, un litige est porté devant le tribunal judiciaire territorialement compétent, avec appel possible devant la cour d'appel d'Aix-en-Provence. Le cabinet de Maître Ilan Guedj, 16 rue Breteuil à Marseille (13001), consacre son activité exclusivement au dommage corporel et défend uniquement des victimes, jamais les assureurs. Le premier échange est gratuit et sans engagement ; le dossier peut aussi être ouvert à distance, depuis toute la France.
+## Questions fréquentes
+### Combien de temps l'assureur a-t-il pour m'indemniser après un accident de la route ?
+Il doit présenter une offre au plus tard huit mois après l'accident, éventuellement provisionnelle, puis une offre définitive dans les cinq mois suivant la date à laquelle il est informé de la consolidation. Le délai le plus favorable à la victime s'applique (article L. 211-9 du code des assurances).
+### Faut-il attendre la consolidation pour demander une indemnisation ?
+Non : vous pouvez demander une indemnisation, et une provision si nécessaire, avant la consolidation. Mais les séquelles ne peuvent être chiffrées qu'une fois l'état stabilisé. Signer une transaction trop tôt peut vous faire renoncer à des préjudices qui n'étaient pas encore connus.
+### Que se passe-t-il si l'assureur ne respecte pas les délais ?
+L'indemnité offerte par l'assureur ou allouée par le juge produit intérêt de plein droit au double du taux de l'intérêt légal, à compter de l'expiration du délai (article L. 211-13). Le juge peut réduire cette pénalité pour des circonstances non imputables à l'assureur.
+### Puis-je revenir sur une transaction signée ?
+Vous avez quinze jours à compter de sa conclusion pour la dénoncer par lettre recommandée (article L. 211-16). Passé ce délai, elle vaut accord définitif : relisez l'offre avant de signer.
+### Quel est le délai pour agir en justice ?
+Dix ans à compter de la date de la consolidation du dommage initial ou aggravé (article 2226 du code civil). Il peut être interrompu, notamment par une demande en justice. Agir sans attendre reste préférable.
+### Ai-je besoin d'un avocat pour être indemnisé ?
+Aucun texte ne l'impose, mais la loi vous laisse le libre choix de vous faire assister d'un avocat et d'un médecin (article L. 211-10). En cas de séquelles ou de désaccord sur l'offre, un avis extérieur sur votre dossier est utile avant toute signature.
+## Vous êtes blessé dans un accident de la route ?
+Avant tout accord avec un assureur, vous pouvez faire analyser votre dossier gratuitement : voir notre page accidents de la route, ouvrez votre dossier en ligne ou contactez le cabinet.
+## Sources
+- Loi n° 85-677 du 5 juillet 1985
+- Code des assurances, articles L. 211-9 à L. 211-17 ; article L. 113-2
+- Code civil, article 2226
+- Code de procédure civile, article 835
+## Articles liés
+Page pivot
+Accident de la route : qui est indemnisé et dans quels délais ?
+Premiers réflexes
+Que faire immédiatement après un accident de la route ?
+Assurance
+Faut-il accepter l'offre d'indemnisation de son assurance ?
+Expertise
+Expertise médicale judiciaire ou amiable ?
+Délais
+Délais de prescription : quand agir ?
+Indemnisation
+Combien toucher après un accident corporel ?
+### Consultation gratuite
+Analysez votre dossier avec un avocat en dommage corporel. 0€ d'avance.
+WhatsApp 06 63 46 59 84 Prendre rendez-vous
+Consultation gratuite · Honoraires au résultat
+Nos domaines
+Accident de la route Erreur médicale Agression Accident de la vie Accident de moto Piéton et cycliste Bouches-du-Rhône
+Agissez maintenant
+Votre accident mérite
+## une indemnisation juste
+Ne laissez pas l'assurance décider seule de ce que vaut votre préjudice. Le cabinet ILAN GUEDJ analyse votre dossier gratuitement et sans engagement.
 Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
 - Consultation gratuite
 - 0 € d'avance de frais

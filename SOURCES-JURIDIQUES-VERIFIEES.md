@@ -19,6 +19,9 @@ Préfixe : `https://www.legifrance.gouv.fr/`
 | Loi 85-677, art. 3 | `loda/article_lc/LEGIARTI000006839422` | Victimes non conductrices ; protection renforcée pour les victimes de moins de 16 ans, de plus de 70 ans, ou titulaires *au moment de l'accident* d'un titre d'incapacité ou d'invalidité d'au moins 80 % |
 | Loi 85-677, art. 6 | `loda/article_lc/LEGIARTI000006839449` | Préjudice des tiers (victimes par ricochet) réparé en tenant compte des limitations ou exclusions applicables à la victime directe |
 | Loi 85-677, art. 4 | `loda/article_lc/LEGIARTI000006839431` | Faute du conducteur. Un utilisateur d'EDPM (trottinette électrique) est conducteur |
+| C. assur. L113-2 | `codes/article_lc/LEGIARTI000035731302` | Version en vigueur depuis le 1er avril 2018. L'assuré doit donner avis à l'assureur de tout sinistre dès qu'il en a connaissance et au plus tard dans le délai fixé par le contrat, lequel ne peut être inférieur à cinq jours ouvrés (deux jours ouvrés en cas de vol). Contrôlé le 9 décembre 2026 sur la page Légifrance archivée (archive.org, capture du 24 janvier 2025) : Légifrance en direct renvoyait un contrôle Cloudflare |
+| C. assur., section « Procédures d'indemnisation » (L211-8 à L211-25) | `codes/id/LEGISCTA000006174255` | La section contient les articles L. 211-9 à L. 211-17 (offre, assistance, intérêts, transaction). Contrôlé le 9 décembre 2026 sur la page Légifrance archivée (archive.org, capture du 17 juin 2024) |
+| CPC 835 | `codes/article_lc/LEGIARTI000042597284` | Référé-provision lorsque l'obligation n'est pas sérieusement contestable. Teneur et date de contrôle : ligne de la section Divers |
 | C. assur. L211-9 | `codes/article_lc/LEGIARTI000006795447` | En cas de décès, l'offre est faite aux héritiers et, s'il y a lieu, au conjoint. Offre : 3 mois après la demande (responsabilité non contestée, dommage quantifié) ; 8 mois après l'accident ; offre provisionnelle si consolidation inconnue à 3 mois ; offre définitive 5 mois après l'information sur la consolidation ; le délai le plus favorable s'applique |
 | C. assur. L211-10 | `codes/article_lc/LEGIARTI000006795457` | Première correspondance : droit à l'avocat et au médecin |
 | C. assur. L211-13 | `codes/article_lc/LEGIARTI000006795491` | Intérêts au double du taux légal |
@@ -87,7 +90,7 @@ Juridictions (annuaire Service-public relu le 25 septembre 2026) : Cour d'appel 
 
 | Texte | Lien |
 |---|---|
-| CPC 835 | `codes/article_lc/LEGIARTI000042597284` | Al. 2 : référé-provision lorsque l'existence de l'obligation n'est pas sérieusement contestable (vérifié le 25 septembre 2026) |
+| CPC 835 | `codes/article_lc/LEGIARTI000042597284` | Al. 2 : référé-provision lorsque l'existence de l'obligation n'est pas sérieusement contestable (vérifié le 25 septembre 2026). Revérifié le 9 décembre 2026 sur la page Légifrance archivée (archive.org, capture du 2 décembre 2024, version en vigueur depuis le 1er janvier 2021) : le président du tribunal judiciaire peut, lorsque l'obligation n'est pas sérieusement contestable, accorder une provision au créancier. Légifrance en direct renvoyait un contrôle Cloudflare |
 | CPC 263 à 284-1 (expertise) | `codes/section_lc/LEGITEXT000006070716/LEGISCTA000006165192/` |
 | CSS L411-2 (accident de trajet) | `codes/article_lc/LEGIARTI000006743008` |
 | CSS L411-1 et L411-2 | section `LEGISCTA000006156122` (Service-public F31881) |

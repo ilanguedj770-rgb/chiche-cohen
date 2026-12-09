@@ -78,6 +78,7 @@
 /contact.html             /contact             301!
 /mentions-legales.html    /mentions-legales    301!
 /guide-5-erreurs.html     /guide-5-erreurs     301!
+/dossier-en-ligne.html    /dossier-en-ligne    301!
 
 # Pages locales par ville (.html → propre)
 /avocat-aix-en-provence.html   /avocat-aix-en-provence   301!
@@ -102,8 +103,35 @@
 /blog/faute-conducteur-victime-indemnisation.html /blog/faute-conducteur-victime-indemnisation 301!
 /blog/indemnisation-victime-passagere-accident.html /blog/indemnisation-victime-passagere-accident 301!
 /blog/medecin-recours-victime.html                /blog/medecin-recours-victime                301!
+/blog/accident-bus-tramway-indemnisation.html    /blog/accident-bus-tramway-indemnisation     301!
+/blog/accident-delit-fuite-indemnisation.html    /blog/accident-delit-fuite-indemnisation     301!
+/blog/accident-moto-indemnisation.html           /blog/accident-moto-indemnisation            301!
+/blog/accident-route-indemnisation.html          /blog/accident-route-indemnisation           301!
+/blog/accident-travail-faute-inexcusable.html    /blog/accident-travail-faute-inexcusable     301!
+/blog/accident-trottinette-electrique-indemnisation.html  /blog/accident-trottinette-electrique-indemnisation  301!
+/blog/accident-velo-indemnisation.html           /blog/accident-velo-indemnisation            301!
+/blog/capitalisation-prejudice-euro-de-rente.html  /blog/capitalisation-prejudice-euro-de-rente  301!
+/blog/carambolage-indemnisation.html             /blog/carambolage-indemnisation              301!
+/blog/coup-du-lapin-indemnisation.html           /blog/coup-du-lapin-indemnisation            301!
+/blog/deces-accident-indemnisation-proches.html  /blog/deces-accident-indemnisation-proches   301!
+/blog/deficit-fonctionnel-permanent-dfp.html     /blog/deficit-fonctionnel-permanent-dfp      301!
+/blog/enfant-victime-accident-indemnisation.html  /blog/enfant-victime-accident-indemnisation  301!
+/blog/fonds-garantie-conducteur-non-assure.html  /blog/fonds-garantie-conducteur-non-assure   301!
+/blog/incidence-professionnelle.html             /blog/incidence-professionnelle              301!
+/blog/infection-nosocomiale-indemnisation.html   /blog/infection-nosocomiale-indemnisation    301!
+/blog/nouvelle-nomenclature-dintilhac-2026.html  /blog/nouvelle-nomenclature-dintilhac-2026   301!
+/blog/oniam-referentiel-tribunal-alea-therapeutique.html  /blog/oniam-referentiel-tribunal-alea-therapeutique  301!
+/blog/pieton-indemnisation-accident.html         /blog/pieton-indemnisation-accident          301!
+/blog/simulateur-dfp-capitalisation.html         /blog/simulateur-dfp-capitalisation          301!
+/blog/souffrances-endurees.html                  /blog/souffrances-endurees                   301!
+/blog/tierce-personne-indemnisation.html         /blog/tierce-personne-indemnisation          301!
+/blog/traumatisme-cranien-indemnisation.html     /blog/traumatisme-cranien-indemnisation      301!
+
+/blog/etapes-indemnisation-accident-route.html /blog/etapes-indemnisation-accident-route 301!
 
 # 2. Catch-all : tout .html restant → version sans extension (placé APRÈS les règles spécifiques)
+#    Netlify n'accepte « * » qu'en fin de chemin : ces deux règles ne s'appliquent
+#    pas, d'où une ligne explicite par page ci-dessus (constaté le 9/12/2026).
 /blog/*.html              /blog/:splat         301!
 /*.html                   /:splat              301!
 
