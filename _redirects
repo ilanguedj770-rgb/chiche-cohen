@@ -127,6 +127,8 @@
 /blog/tierce-personne-indemnisation.html         /blog/tierce-personne-indemnisation          301!
 /blog/traumatisme-cranien-indemnisation.html     /blog/traumatisme-cranien-indemnisation      301!
 
+/blog/etapes-indemnisation-accident-route.html /blog/etapes-indemnisation-accident-route 301!
+
 # 2. Catch-all : tout .html restant → version sans extension (placé APRÈS les règles spécifiques)
 #    Netlify n'accepte « * » qu'en fin de chemin : ces deux règles ne s'appliquent
 #    pas, d'où une ligne explicite par page ci-dessus (constaté le 9/12/2026).

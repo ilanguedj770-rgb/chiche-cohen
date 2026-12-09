@@ -6,6 +6,7 @@
 
 ## Pages satellites
 - `/blog/que-faire-apres-accident-route`
+- `/blog/etapes-indemnisation-accident-route`
 - `/blog/accident-moto-indemnisation`
 - `/blog/accident-velo-indemnisation`
 - `/blog/pieton-indemnisation-accident`

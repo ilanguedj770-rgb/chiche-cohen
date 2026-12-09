@@ -198,6 +198,7 @@ BLOG = {
     "deficit-fonctionnel-permanent-dfp": ("Un taux de DFP vous a été proposé&nbsp;?", "Le taux retenu et la valeur du point se discutent. Faites vérifier gratuitement l'évaluation qui vous est proposée."),
     "delai-prescription-accident-corporel": ("Vous craignez d'être hors délai&nbsp;?", "Les délais varient selon le type d'accident et certains peuvent être interrompus. Faites vérifier gratuitement où en est votre dossier."),
     "enfant-victime-accident-indemnisation": ("Votre enfant a été blessé dans un accident&nbsp;?", "Son indemnisation doit tenir compte de toute sa vie future. Faites le point gratuitement avec un avocat qui défend uniquement les victimes."),
+    "etapes-indemnisation-accident-route": ("Vous ne savez pas à quelle étape en est votre dossier&nbsp;?", "Faites le point gratuitement : un avocat qui défend uniquement les victimes vous explique les prochaines échéances."),
     "erreur-medicale-droits-victime": ("Vous pensez avoir été victime d'une erreur médicale&nbsp;?", "CCI, ONIAM ou tribunal&nbsp;: faites examiner gratuitement votre situation avant de choisir la procédure."),
     "expertise-medicale-judiciaire": ("Vous êtes convoqué à une expertise médicale&nbsp;?", "Amiable ou judiciaire, une expertise se prépare en amont. Parlons-en gratuitement avant la date."),
     "faute-conducteur-victime-indemnisation": ("L'assureur invoque votre faute de conducteur&nbsp;?", "Une faute ne prive pas automatiquement de toute indemnisation. Faites vérifier gratuitement la position de l'assureur."),
