@@ -241,7 +241,8 @@ def apply(path: Path) -> bool:
     s = re.sub(r"""onclick="Calendly\.initPopupWidget\(\{url: 'https://calendly\.com/guedj-chiche-cohen'\}\);""", 'data-calendly onclick="', s)
     s = s.replace(' onclick="return false;"', "")
     # Le bouton du menu mobile indique son état aux lecteurs d'écran.
-    s = s.replace("menu.classList.toggle('hidden');", "menu.classList.toggle('hidden'); btn.setAttribute('aria-expanded', String(!menu.classList.contains('hidden')));")
+    s = re.sub(r"menu\.classList\.toggle\('hidden'\);(?: btn\.setAttribute\('aria-expanded', String\(!menu\.classList\.contains\('hidden'\)\)\);)*",
+               "menu.classList.toggle('hidden'); btn.setAttribute('aria-expanded', String(!menu.classList.contains('hidden')));", s)
     if s != avant:
         path.write_text(s, encoding="utf-8")
     return True
