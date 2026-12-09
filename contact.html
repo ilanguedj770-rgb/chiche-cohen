@@ -36,7 +36,7 @@
     <meta name="twitter:description" content="Contactez Maître Ilan Guedj, avocat en dommage corporel à Marseille : 06 63 46 59 84, WhatsApp, rendez-vous en ligne. Première consultation gratuite.">
     <meta name="twitter:image" content="https://ig-avocat.com/img/og-cover.jpg">
     <link rel="icon" type="image/svg+xml" href="img/favicon.svg">
-    <link rel="stylesheet" href="css/tailwind.css?v=0a955ba0e4">
+    <link rel="stylesheet" href="css/tailwind.css?v=f1d27ab69c">
     <link rel="preload" href="fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
 
@@ -500,7 +500,7 @@
 <!-- GEO:ENTITY-GRAPH:END -->
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
 <link rel="alternate" type="application/rss+xml" title="Guides de Maître Ilan Guedj — flux RSS" href="/feed.xml">
-    <script src="/js/ig-tracking.js?v=9b9dec929f" defer></script>
+    <script src="/js/ig-tracking.js?v=8e1265988e" defer></script>
     <script src="/js/ig-consent.js?v=4b970f245c" defer></script>
     <!-- LAYOUT:HEAD:START -->
     <meta name="theme-color" content="#FAF7F2">
@@ -850,6 +850,7 @@
                         submitBtn.classList.add('hidden');
                         // GTM event
                         if (window.dataLayer) window.dataLayer.push({ event: 'form_submit', form_name: 'contact_form' });
+                        if (window.igFormSuccess) window.igFormSuccess('contact');
                     } else {
                         submitBtn.disabled = false;
                         submitBtn.innerHTML = '<svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg><span>Réessayer</span>';

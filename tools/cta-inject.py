@@ -209,6 +209,7 @@ BLOG = {
     "indemnisation-victime-passagere-accident": ("Passager blessé dans un accident&nbsp;?", "Faites vérifier gratuitement l'offre qui vous est faite, avec un avocat qui défend uniquement les victimes."),
     "infection-nosocomiale-indemnisation": ("Une infection contractée à l'hôpital&nbsp;?", "Établissement, ONIAM ou CCI&nbsp;: le bon interlocuteur dépend de la gravité des séquelles. Faites examiner gratuitement votre dossier."),
     "medecin-recours-victime": ("Une expertise médicale approche&nbsp;?", "Le cabinet travaille avec des médecins-recours indépendants. Parlons gratuitement de votre expertise à venir."),
+    "nouvelle-nomenclature-dintilhac-2026": ("Une question sur la nomenclature des préjudices&nbsp;?", "Le rapport de novembre 2026 propose une révision. Faites le point gratuitement sur ce qui s'applique à votre dossier."),
     "oniam-referentiel-tribunal-alea-therapeutique": ("Vous avez reçu une offre de l'ONIAM&nbsp;?", "Vous n'êtes pas tenu de l'accepter. Faites-la comparer gratuitement avant de signer."),
     "pieton-indemnisation-accident": ("Piéton renversé&nbsp;?", "Le droit à indemnisation est rarement contesté&nbsp;: tout se joue sur le chiffrage. Faites vérifier gratuitement l'offre de l'assureur."),
     "preparer-expertise-medicale-accident-grave": ("Une expertise médicale est prévue&nbsp;?", "Les jours qui la précèdent comptent. Parlons-en gratuitement avant la date pour la préparer ensemble."),
@@ -370,7 +371,7 @@ def do_blog_article(src, slug):
         row_end = match_tag(src, row)
         p = re.compile(r'\s*<p class="text-gray-500 text-sm mt-6">.*?</p>', re.S).match(src, row_end)
         src = swap_region(src, "FIN", end_row(), row, p.end() if p else row_end)
-    return src
+    return maillage_article(src, slug)
 
 
 def do_blog_index(src):
@@ -412,23 +413,40 @@ def lead_paragraph_end(src, hs, he):
     return pe + m.end() if m else pe
 
 
+def place_or_replace(src, name, html, anchor_fn):
+    """Remplace un bloc déjà posé sans recalculer son ancre (les héros ont changé de classe)."""
+    if has_block(src, name):
+        return replace_block(src, name, html)
+    try:
+        pos = anchor_fn()
+    except ValueError:
+        print(f"  ancre {name} introuvable, bloc inchangé")
+        return src
+    return put(src, name, html, pos)
+
+
 def do_city(src, slug):
     where = CITIES[slug]
-    hs, he = first_section_bounds(src)
-    src = put(src, "HERO", hero_block(f"Victime d'un accident {where}&nbsp;? Consultation gratuite."), lead_paragraph_end(src, hs, he))
-    anchor = src.index("<!-- ===== NOS 4 DOMAINES")
-    src = put(src, "MILIEU", band(f"Blessé {where}&nbsp;: accident, erreur médicale, agression&nbsp;?",
-                                  f"Le cabinet accompagne les victimes {where}, en visioconférence ou sur place pour les expertises et les audiences. "
-                                  "Faites le point gratuitement sur votre dossier."), anchor)
+    src = place_or_replace(
+        src, "HERO",
+        hero_block(f"Victime d'un accident {where}&nbsp;? Consultation gratuite."),
+        lambda: lead_paragraph_end(src, *first_section_bounds(src)),
+    )
+    milieu = band(f"Blessé {where}&nbsp;: accident, erreur médicale, agression&nbsp;?",
+                  f"Le cabinet accompagne les victimes {where}, en visioconférence ou sur place pour les expertises et les audiences. "
+                  "Faites le point gratuitement sur votre dossier.")
+    src = place_or_replace(src, "MILIEU", milieu, lambda: src.index("<!-- ===== NOS 4 DOMAINES"))
     return do_end_section(src)
 
 
 def do_service(src, slug):
     title, text = SERVICES[slug]
-    hs, he = first_section_bounds(src)
-    src = put(src, "HERO", hero_block("Premier échange gratuit et confidentiel avec Maître Ilan Guedj."), lead_paragraph_end(src, hs, he))
-    anchor = src.index("<!-- ===== PROCÉDURE DÉTAILLÉE")
-    src = put(src, "MILIEU", band(title, text), anchor)
+    src = place_or_replace(
+        src, "HERO",
+        hero_block("Premier échange gratuit et confidentiel avec Maître Ilan Guedj."),
+        lambda: lead_paragraph_end(src, *first_section_bounds(src)),
+    )
+    src = place_or_replace(src, "MILIEU", band(title, text), lambda: src.index("<!-- ===== PROCÉDURE DÉTAILLÉE"))
     return do_end_section(src)
 
 
@@ -530,12 +548,224 @@ def consent(src):
     return src
 
 
+# --------------------------------------------------------------------------
+# Maillage des articles : encart « Parler à un avocat » + 2 ou 3 liens
+# vers la page de service. Idempotent (marqueurs CTA:PARLER et CTA:LIENS).
+# L'article sur l'accident du travail n'a pas de page parmi les quatre
+# domaines : encart vers /contact seulement, sans nouveau contenu.
+# --------------------------------------------------------------------------
+ROUTE_PHRASES = [
+    "loi&nbsp;Badinter", "loi Badinter", "Loi Badinter",
+    "accident de la circulation", "accident de la route",
+    "offre de l'assureur", "offre de l'assurance",
+    "véhicule terrestre à moteur",
+]
+MEDICAL_PHRASES = [
+    "erreur médicale", "accident médical", "aléa thérapeutique",
+    "commission de conciliation", "infection nosocomiale",
+]
+AGRESSION_PHRASES = [
+    "commission d'indemnisation des victimes d'infractions",
+    "victime d'une infraction", "une agression", "l'agression",
+]
+PREJUDICE_PHRASES = [
+    "nomenclature Dintilhac", "poste de préjudice", "postes de préjudice",
+    "offre de l'assureur", "déficit fonctionnel", "souffrances endurées",
+    "tierce personne", "incidence professionnelle",
+]
+
+ROUTE_DOSSIER = {
+    "accident-bus-tramway-indemnisation", "accident-delit-fuite-indemnisation",
+    "accident-moto-indemnisation", "accident-route-indemnisation",
+    "accident-trottinette-electrique-indemnisation", "accident-velo-indemnisation",
+    "carambolage-indemnisation", "coup-du-lapin-indemnisation",
+    "etapes-indemnisation-accident-route", "faute-conducteur-victime-indemnisation",
+    "fonds-garantie-conducteur-non-assure", "indemnisation-victime-passagere-accident",
+    "pieton-indemnisation-accident", "que-faire-apres-accident-route",
+    "refuser-offre-assurance-accident",
+}
+ROUTE_SANS_DOSSIER = {
+    "capitalisation-prejudice-euro-de-rente", "deces-accident-indemnisation-proches",
+    "deficit-fonctionnel-permanent-dfp", "enfant-victime-accident-indemnisation",
+    "expertise-medicale-judiciaire", "incidence-professionnelle",
+    "indemnisation-accident-corporel", "indemnisation-accident-grave",
+    "medecin-recours-victime", "preparer-expertise-medicale-accident-grave",
+    "simulateur-dfp-capitalisation", "souffrances-endurees",
+    "tierce-personne-indemnisation", "traumatisme-cranien-indemnisation",
+    "nouvelle-nomenclature-dintilhac-2026",
+}
+MEDICAL_SLUGS = {
+    "erreur-medicale-droits-victime", "infection-nosocomiale-indemnisation",
+    "oniam-referentiel-tribunal-alea-therapeutique",
+}
+
+FALLBACKS = {
+    "accidents-route": [
+        ("/accidents-route", "avocat accident de la route à Marseille"),
+        ("/accidents-route#qui-est-indemnise", "qui est indemnisé selon la loi Badinter"),
+        ("/accidents-route#delais", "les délais d'offre de l'assureur"),
+    ],
+    "erreur-medicale": [
+        ("/erreur-medicale", "avocat erreur médicale à Marseille"),
+        ("/erreur-medicale#faute-alea", "la distinction entre la faute et l'aléa"),
+        ("/erreur-medicale#delais", "les délais après un accident médical"),
+    ],
+    "agression": [
+        ("/agression", "avocat pour une agression à Marseille"),
+        ("/agression", "la demande d'indemnisation après une agression"),
+        ("/agression", "les délais devant la commission"),
+    ],
+}
+
+MAILLAGE = {}
+for _slug in ROUTE_DOSSIER | ROUTE_SANS_DOSSIER:
+    phrases = ROUTE_PHRASES + (PREJUDICE_PHRASES if _slug in ROUTE_SANS_DOSSIER else [])
+    MAILLAGE[_slug] = [("accidents-route", phrases)]
+for _slug in MEDICAL_SLUGS:
+    MAILLAGE[_slug] = [("erreur-medicale", MEDICAL_PHRASES)]
+MAILLAGE["agression-victime-droits-recours"] = [("agression", AGRESSION_PHRASES)]
+MAILLAGE["delai-prescription-accident-corporel"] = [
+    ("accidents-route", ROUTE_PHRASES),
+    ("erreur-medicale", MEDICAL_PHRASES),
+    ("agression", AGRESSION_PHRASES),
+]
+MAILLAGE["accident-travail-faute-inexcusable"] = []
+
+LINK_CLASS = "text-blue-600 hover:underline font-semibold"
+
+
+def service_hrefs(html, path):
+    return re.findall(rf'href="(?:\.\./|/){re.escape(path)}(?:#|")', html)
+
+
+def mask_cta(html):
+    blocks = []
+
+    def repl(m):
+        blocks.append(m.group(0))
+        return f"\x00CTA{len(blocks) - 1}\x00"
+
+    masked = re.sub(r"<!-- CTA:[A-Z0-9-]+:START -->.*?<!-- CTA:[A-Z0-9-]+:END -->", repl, html, flags=re.S)
+    return masked, blocks
+
+
+def unmask_cta(html, blocks):
+    for i, block in enumerate(blocks):
+        html = html.replace(f"\x00CTA{i}\x00", block)
+    return html
+
+
+def wrap_once(html, phrase, href):
+    """Première occurrence dans le texte, hors titre, lien, script et balise."""
+    pattern = re.compile(
+        r"(<h[1-6]\b[^>]*>.*?</h[1-6]>)|(<a\b[^>]*>.*?</a>)|(<script\b[^>]*>.*?</script>)|(<[^>]+>)|("
+        + re.escape(phrase) + r")",
+        re.I | re.S,
+    )
+    done = {"n": 0}
+
+    def repl(m):
+        if m.group(5) and not done["n"]:
+            done["n"] = 1
+            return f'<a href="{href}" class="{LINK_CLASS}">{m.group(5)}</a>'
+        return m.group(0)
+
+    return pattern.sub(repl, html), done["n"]
+
+
+def fallback_html(targets, room):
+    pools = {path: list(FALLBACKS[path]) for path, _phrases in targets}
+    links = []
+    while room > 0 and any(pools.values()):
+        for path, _phrases in targets:
+            if room <= 0 or not pools[path]:
+                continue
+            href, label = pools[path].pop(0)
+            links.append(f'<a href="{href}" class="{LINK_CLASS}">{label}</a>')
+            room -= 1
+    if len(links) == 1:
+        inner = links[0]
+    elif len(links) == 2:
+        inner = f"{links[0]} et {links[1]}"
+    else:
+        inner = ", ".join(links[:-1]) + " et " + links[-1]
+    return (
+        '<p class="text-gray-700 leading-relaxed mb-6">Pour situer ce guide dans un dossier&nbsp;: '
+        f"{inner}.</p>"
+    )
+
+
+def add_contextual_links(body, targets):
+    if not targets:
+        return body
+    paths = []
+    for path, _phrases in targets:
+        if path not in paths:
+            paths.append(path)
+
+    def total(html):
+        return sum(len(service_hrefs(html, path)) for path in paths)
+
+    if total(body) >= 2:
+        return body
+    room = 3 - total(body)
+    masked, blocks = mask_cta(body)
+    for path, phrases in targets:
+        for phrase in phrases:
+            if room <= 0:
+                break
+            masked, n = wrap_once(masked, phrase, "/" + path)
+            room -= n
+        if room <= 0:
+            break
+    body = unmask_cta(masked, blocks)
+    if total(body) >= 2:
+        return body
+    room = 3 - total(body)
+    paragraph = fallback_html(targets, room)
+    faq = re.search(r"<h2\b[^>]*>\s*Questions fréquentes\s*</h2>", body)
+    pos = faq.start() if faq else len(body)
+    return put(body, "LIENS", paragraph, pos)
+
+
+def parler_box(dossier):
+    liens = '<a href="/contact" class="font-semibold text-blue-700 underline">Écrire au cabinet</a>'
+    if dossier:
+        liens += ('<a href="/dossier-en-ligne" class="font-semibold text-blue-700 underline">'
+                  "Ouvrir un dossier en ligne</a>")
+    return (
+        '<aside class="my-10 rounded-2xl border border-gray-200 bg-gray-50 p-6" aria-label="Parler à un avocat">'
+        '<p class="text-lg font-bold text-gray-900">Parler à un avocat</p>'
+        '<p class="mt-2 text-gray-700 leading-relaxed">Premier échange gratuit, 0&nbsp;€ d\'avance. '
+        "Le cabinet défend uniquement les victimes.</p>"
+        f'<p class="mt-4 flex flex-wrap gap-x-4 gap-y-2 text-sm">{liens}</p>'
+        "</aside>\n"
+    )
+
+
+def maillage_article(src, slug):
+    if slug not in MAILLAGE:
+        raise SystemExit(f"maillage manquant pour l'article {slug}")
+    a0 = src.index("<!-- ARTICLE -->")
+    a1 = src.index("<!-- SIDEBAR -->")
+    body = add_contextual_links(src[a0:a1], MAILLAGE[slug])
+    src = src[:a0] + body + src[a1:]
+    a0 = src.index("<!-- ARTICLE -->")
+    a1 = src.index("<!-- SIDEBAR -->")
+    faq = re.search(r"<h2\b[^>]*>\s*Questions fréquentes\s*</h2>", src[a0:a1])
+    if not faq:
+        raise SystemExit(f"FAQ introuvable dans {slug}")
+    return put(src, "PARLER", parler_box(slug in ROUTE_DOSSIER), a0 + faq.start())
+
+
 def main():
     os.chdir(ROOT)
     changed = []
     pages = sorted(glob.glob("*.html") + glob.glob("blog/*.html"))
     for path in pages:
         slug = os.path.basename(path)[:-5]
+        if slug == "404":
+            continue
         src = open(path, encoding="utf-8").read()
         orig = src
         if path == "guide-5-erreurs.html":

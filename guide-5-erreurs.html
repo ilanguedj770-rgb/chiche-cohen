@@ -1130,6 +1130,7 @@
             successMsg.classList.remove('hidden');
             submitBtn.classList.add('hidden');
             if (window.dataLayer) window.dataLayer.push({ event: 'form_submit', form_name: 'guide_5_erreurs' });
+            if (window.igFormSuccess) window.igFormSuccess('guide_5_erreurs');
           } else {
             submitBtn.disabled = false;
             submitBtn.textContent = 'Réessayer';

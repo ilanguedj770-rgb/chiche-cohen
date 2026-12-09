@@ -8,7 +8,8 @@
  *   clic_calendly       ouverture du module Calendly     (+ emplacement) — intention, pas une conversion
  *   clic_dossier_en_ligne  clic vers la création d'un dossier sur espace.ig-avocat.com (?creation=1)
  *   calendly_rdv        rendez-vous Calendly CONFIRMÉ (postMessage calendly.event_scheduled)
- *   form_submit         poussé par contact.html, après réponse OK de Formspree
+ *   form_submit         poussé par contact.html et guide-5-erreurs.html, après réponse OK de Formspree
+ *   formulaire_envoye   poussé par window.igFormSuccess, appelé seulement après réponse OK
  *   lead_magnet_submit  poussé par index.html, après réponse OK de Formspree
  *   exit_popup_cta      poussé par la popup de sortie (index.html), inchangé
  *
@@ -113,6 +114,13 @@
     var place = el ? placeOf(el) : 'contenu';
     return sendGa4('generate_lead', { form_id: formId || 'contact-form', link_location: linkLocation(place) });
   };
+  // Distinct de form_submit : ne part que si la page l'appelle après une réponse OK.
+  // Pas d'écouteur de clic, pas d'observation du message de succès.
+  window.igFormSuccess = function (formId) {
+    var id = formId || 'contact';
+    push('formulaire_envoye', { form_id: id, emplacement: 'formulaire' });
+    return sendGa4('generate_lead', { form_id: id, link_location: 'corps' });
+  };
 
   function kindOf(el) {
     var href = (el.getAttribute('href') || '').toLowerCase();
@@ -207,20 +215,6 @@
     seenInMemory[id] = true;
     push('calendly_rdv', { emplacement: lastCalendlyPlace || (document.querySelector('.calendly-inline-widget') ? 'calendly_integre' : 'calendly') });
   });
-
-  // Formulaire de contact (Formspree) : le succès retire la classe « hidden ».
-  function watchContactForm() {
-    var form = document.getElementById('contact-form');
-    var success = document.getElementById('form-success');
-    if (!form || !success || success.getAttribute('data-ig-lead')) return;
-    success.setAttribute('data-ig-lead', '1');
-    var obs = new MutationObserver(function () {
-      if (success.classList.contains('hidden')) return;
-      window.igLead(form.id || 'contact-form', form);
-      obs.disconnect();
-    });
-    obs.observe(success, { attributes: true, attributeFilter: ['class'] });
-  }
 
   // ---- Barre d'appel mobile, seulement s'il n'y en a pas déjà une ----
   function classNameOf(node) {
@@ -352,7 +346,6 @@
   }
 
   function bootUi() {
-    watchContactForm();
     ensureCallbar();
     barreSelonDefilement();
   }

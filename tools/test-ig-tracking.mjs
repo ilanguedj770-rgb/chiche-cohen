@@ -125,23 +125,29 @@ function click(window, el) {
   assert(bar.querySelector('a[href^="tel:"]'), 'le téléphone est bien là');
 }
 
-// --- formulaire de contact ---
+// --- formulaire : ni le chargement, ni un clic, ni l'affichage du message ne comptent ---
 {
   const w = boot(
-    '<main><form id="contact-form"><div id="form-success" class="hidden">OK</div></form></main>',
+    '<main><form id="contact-form"><button id="send" type="button">Envoyer ma demande</button>' +
+    '<div id="form-success" class="hidden">OK</div></form></main>',
     '/contact'
   );
+  const before = eventsOf(w.dataLayer).filter((e) => e.event === 'formulaire_envoye' || e.event === 'generate_lead');
+  assert(before.length === 0, 'aucun événement formulaire au chargement');
+  click(w, w.document.getElementById('send'));
   const success = w.document.getElementById('form-success');
   success.classList.remove('hidden');
   await new Promise((r) => setTimeout(r, 20));
+  const afterUi = eventsOf(w.dataLayer).filter((e) => e.event === 'formulaire_envoye' || e.event === 'generate_lead');
+  assert(afterUi.length === 0, 'ni le clic ni le message de succès ne déclenchent l\'envoi');
+  w.igFormSuccess('contact');
+  w.igFormSuccess('contact');
   const leads = eventsOf(w.dataLayer).filter((e) => e.event === 'generate_lead');
-  assert(leads.length === 1, 'generate_lead une fois');
-  assert(leads[0] && leads[0].form_id === 'contact-form', 'form_id contact-form');
-  assert(leads[0] && leads[0].link_location === 'corps', 'formulaire dans le corps');
-  success.className = 'hidden';
-  success.classList.remove('hidden');
-  await new Promise((r) => setTimeout(r, 20));
-  assert(eventsOf(w.dataLayer).filter((e) => e.event === 'generate_lead').length === 1, 'pas de second generate_lead');
+  const sent = eventsOf(w.dataLayer).filter((e) => e.event === 'formulaire_envoye');
+  assert(sent.length === 1, 'formulaire_envoye une seule fois');
+  assert(sent[0] && sent[0].form_id === 'contact', 'form_id contact');
+  assert(leads.length === 1 && leads[0].form_id === 'contact', 'generate_lead seulement après igFormSuccess');
+  assert(leads[0].link_location === 'corps', 'formulaire dans le corps');
 }
 
 if (failed) {
