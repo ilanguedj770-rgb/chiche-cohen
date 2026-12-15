@@ -2,7 +2,7 @@
 
 > Corpus texte intégral du site https://ig-avocat.com, mis à disposition des assistants IA et des moteurs de réponse. Maître Ilan Guedj, avocat au barreau de Marseille, 16 rue Breteuil, 13001 Marseille — activité exclusivement consacrée à la défense des victimes de dommage corporel. Consultation gratuite, aucune avance de frais, honoraires uniquement au résultat. Téléphone : 06 63 46 59 84 — contact@ig-avocat.com.
 
-Version générée le 2026-12-09. Synthèse courte : https://ig-avocat.com/llms.txt
+Version générée le 2026-12-15. Synthèse courte : https://ig-avocat.com/llms.txt
 
 ---
 
@@ -3171,7 +3171,7 @@ Ce système a été créé par la loi du 6 juillet 1990 pour garantir aux victim
 ## 2. Quelles infractions ouvrent droit à l'indemnisation par la CIVI ?
 La loi distingue deux régimes d'indemnisation selon la gravité des préjudices subis.
 ### Régime de droit commun — indemnisation intégrale
-Ce régime s'applique lorsque les faits ont entraîné une incapacité totale de travail (ITT) supérieure à un mois, ou lorsque l'infraction est constitutive d'un viol, d'une agression sexuelle, d'une traite des êtres humains ou d'une atteinte à la dignité de la personne. Dans ce cas, la victime peut obtenir la réparation intégrale de l'ensemble de ses préjudices selon la nomenclature Dintilhac.
+Ce régime s'applique lorsque les faits ont entraîné une incapacité totale de travail (ITT) supérieure à un mois, ou lorsque l'infraction est constitutive d'un viol, d'une agression sexuelle, d'une traite des êtres humains ou d'une atteinte à la dignité de la personne. Dans ce cas, la victime peut obtenir la réparation intégrale de l'ensemble de ses préjudices selon la nomenclature Dintilhac. Ce que ce nombre de jours signifie, qui l'indique et pourquoi il ne fixe pas le montant : ITT après une agression.
 ### Régime spécial — indemnisation plafonnée
 Lorsque l'ITT est inférieure à un mois, la victime peut quand même saisir la CIVI, mais sous conditions : ressources inférieures au plafond de l'aide juridictionnelle partielle, troubles graves dans ses conditions de vie, impossibilité d'être indemnisée autrement. L'indemnisation est alors plafonnée à 4 857 € (Service-public, fiche vérifiée le 14 août 2026). Pour certaines violences (victime mineure, conjoint, partenaire de Pacs ou concubin, ITT de 8 à 29 jours), un régime spécifique s'applique, plafonné à 5 000 €.
 ### Condition de nationalité ou de résidence
@@ -3224,6 +3224,8 @@ La demande d'indemnisation devant la CIVI doit être présentée dans un délai 
 ### L'indemnisation de la CIVI est-elle cumulable avec d'autres indemnisations ?
 L'indemnisation versée par le FGTI est subsidiaire : elle est diminuée des sommes déjà perçues d'autres organismes (assureur, mutuelle, Sécurité sociale). En revanche, une condamnation pénale de l'auteur à des dommages et intérêts est complémentaire à la procédure CIVI. Un avocat en dommage corporel coordonne tous ces recours pour maximiser l'indemnisation totale.
 ## Articles liés
+ITT
+ITT après une agression : jours d'incapacité et indemnisation
 Indemnisation
 Combien toucher après un accident corporel ?
 Décès
@@ -5567,6 +5569,105 @@ Infection nosocomiale — Faites vérifier
 Une infection contractée
 ## à l'hôpital ?
 Le cabinet n'intervient que pour les victimes, jamais pour les établissements ou leurs assureurs.
+Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
+- Consultation gratuite
+- 0 € d'avance de frais
+- Honoraires au résultat
+- Réponse rapide
+Vous préférez écrire ? Formulaire de contact
+WhatsApp Appeler RDV
+
+---
+
+## ITT après une agression : jours d'incapacité et indemnisation
+URL : https://ig-avocat.com/blog/itt-agression-indemnisation
+
+Agression
+# ITT après une agression : jours d'incapacité et indemnisation
+Publié le 15 décembre 2026 8 min de lecture Maître Ilan Guedj
+Une question sur votre situation ? Premier échange gratuit et confidentiel.
+Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
+- Consultation gratuite
+- 0 € d'avance de frais
+- Honoraires au résultat
+- Réponse rapide
+Après une agression, l'incapacité totale de travail (ITT) est le nombre de jours pendant lesquels les blessures ou les troubles gênent de façon notable les actes de la vie quotidienne. Ce n'est pas un arrêt de travail, et ce n'est pas réservé aux personnes qui ont un emploi. Le médecin l'indique sur le certificat médical initial, souvent un médecin légiste de l'unité médico-judiciaire après une plainte. Au pénal, l'article 222-11 du code pénal vise une ITT pendant plus de huit jours ; huit jours exactement relèvent d'un autre texte. Pour l'indemnisation, ce chiffre ne fixe aucun montant : la réparation intégrale devant la commission d'indemnisation des victimes d'infractions suppose, hors certaines infractions énumérées par l'article 706-3, une ITT d'au moins un mois, une incapacité permanente ou un décès. Le montant se discute ensuite poste par poste, à partir de l'expertise.
+Vous avez reçu un certificat avec un nombre de jours d'ITT, et vous vous demandez ce que ce chiffre change vraiment ? Il sert d'abord à qualifier les faits au pénal. Il peut ensuite ouvrir, ou non, la réparation intégrale devant la commission. Il ne dit pas, à lui seul, ce qui peut vous être dû.
+Ce guide explique ce que l'ITT signifie, qui l'indique, le seuil de plus de huit jours, et pourquoi l'indemnisation se construit ailleurs. Il complète le guide Victime d'agression : droits, CIVI et FGTI et la page indemnisation après une agression à Marseille. Il informe ; il ne remplace pas l'examen de votre dossier.
+## À retenir
+- →L'ITT décrit une gêne dans les actes du quotidien. Elle n'est pas la durée de l'arrêt de travail.
+- →Le médecin propose une durée. Le magistrat qualifie l'infraction.
+- →Le délit de l'article 222-11 suppose une ITT pendant plus de huit jours. Huit jours exactement n'y entrent pas.
+- →L'indemnisation ne se calcule pas en multipliant ces jours. Elle se discute à l'expertise, poste par poste.
+## Ce que signifie l'ITT
+Le code pénal utilise l'expression « incapacité totale de travail » sans la définir. La Haute Autorité de santé, dans ses recommandations sur le certificat médical initial d'une personne victime de violences (2011), décrit une gêne fonctionnelle : la durée pendant laquelle les lésions ou les troubles, physiques et psychiques, gênent de façon notable les activités quotidiennes. Manger, dormir, se laver, s'habiller, se déplacer, faire ses courses ; jouer, lorsqu'il s'agit d'un enfant.
+Le mot « travail » prête à confusion. L'ITT concerne aussi une personne sans emploi, un enfant, une personne retraitée. Elle ne dépend pas du courage de la victime, ni de sa situation professionnelle. La durée d'une hospitalisation se mentionne si elle a eu lieu ; elle ne sert pas, à elle seule, à fixer l'ITT.
+Trois notions voisines ne se confondent pas. L'arrêt de travail est le document qui justifie une absence professionnelle et le versement d'indemnités journalières : sa durée peut être différente. Le déficit fonctionnel temporaire est le poste de la nomenclature Dintilhac utilisé pour l'indemnisation civile. L'ITT pénale est le chiffre qui aide à qualifier l'infraction. La Haute Autorité de santé demande au médecin de l'expliquer à la personne examinée, et de ne pas laisser croire que ce chiffre remet en cause l'arrêt de travail éventuellement prescrit.
+## Qui indique cette durée
+C'est le médecin qui vous examine. Il l'écrit, en toutes lettres, sur le certificat médical initial, lorsqu'il peut la déterminer. Si l'état ne permet pas encore de la fixer (lésion encore évolutive, nourrisson, personne déjà dépendante), la Haute Autorité de santé recommande un certificat descriptif, sans durée inventée. La durée peut être précisée ensuite.
+Après un dépôt de plainte, l'examen est souvent réalisé par un médecin légiste, dans une unité médico-judiciaire, sur réquisition d'un officier de police judiciaire. Le certificat décrit les lésions et le retentissement, y compris psychique, et propose un nombre de jours. Votre médecin traitant peut, de son côté, établir un certificat et, si votre état le justifie, un arrêt de travail : ce sont deux documents distincts.
+Cette durée est une appréciation médicale, pas un jugement. L'argumentaire de la Haute Autorité de santé (2011) rappelle que la preuve repose en général sur les certificats ou, le cas échéant, sur un rapport d'expertise, et que cette production n'est ni toujours nécessaire, ni à elle seule suffisante. Le magistrat qualifie l'infraction. Il n'est pas lié par le chiffre inscrit sur le certificat, et il doit pouvoir le vérifier à partir des éléments du dossier. Conserver le certificat, les comptes rendus de soins et les photographies datées permet cette vérification.
+## Le seuil de plus de huit jours
+L'article 222-11 du code pénal dispose que les violences ayant entraîné une incapacité totale de travail pendant plus de huit jours sont punies de trois ans d'emprisonnement et de 45 000 euros d'amende. Ces peines concernent l'auteur. Elles ne sont pas une formule de calcul de ce qui vous est dû. L'article 222-12 aggrave la peine lorsque certaines circonstances sont réunies.
+Huit jours exactement ne sont pas « plus de huit jours ». L'article 222-13 vise les violences ayant entraîné une incapacité de travail inférieure ou égale à huit jours, ou n'ayant entraîné aucune incapacité de travail, lorsqu'une circonstance qu'il énumère est réunie : par exemple des faits commis par le conjoint, le concubin ou le partenaire de Pacs, avec usage ou menace d'une arme, ou sur un mineur de quinze ans. La liste du texte est plus longue. Dans ces cas, l'infraction reste un délit, même si l'ITT est courte ou absente.
+Hors les cas des articles 222-13 et 222-14 (ce dernier vise des violences habituelles), l'article R. 625-1 punit d'une contravention de 5e classe les violences volontaires ayant entraîné une incapacité totale de travail d'une durée inférieure ou égale à huit jours. Le seuil de huit jours change donc la qualification, et souvent la juridiction : tribunal correctionnel ou tribunal de police. Il ne dit pas si vos préjudices seront réparés, ni à quelle hauteur.
+Un certificat d'ITT après une agression ?
+Le nombre de jours ne dit pas, à lui seul, ce qui peut être réparé. Un premier échange gratuit permet de regarder votre dossier.
+Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
+- Consultation gratuite
+- 0 € d'avance de frais
+- Honoraires au résultat
+- Réponse rapide
+Vous préférez écrire ? Formulaire de contact
+## Un autre seuil : un mois, pour l'indemnisation
+Le seuil d'indemnisation n'est pas le seuil pénal. L'article 706-3 du code de procédure pénale prévoit la réparation intégrale des atteintes à la personne lorsque les faits présentent le caractère matériel d'une infraction et qu'ils ont entraîné la mort, une incapacité permanente ou une incapacité totale de travail d'au moins un mois. Certaines infractions qu'il énumère, notamment sexuelles, ouvrent cette réparation sans ce seuil de durée.
+Une ITT de dix ou vingt jours peut donc correspondre au délit de l'article 222-11 sans, à elle seule, ouvrir la réparation intégrale de l'article 706-3. À l'inverse, une incapacité permanente, même après une ITT plus courte, change l'analyse. En dessous d'un mois, et sans incapacité permanente, une autre demande reste possible, sous conditions. Les régimes, les délais et le versement par le Fonds de garantie des victimes des actes de terrorisme et d'autres infractions (FGTI) sont expliqués sur la page agression et dans le guide CIVI et FGTI.
+La commission d'indemnisation des victimes d'infractions (CIVI) est saisie par une requête. L'auteur n'a pas besoin d'être identifié, ni solvable, pour que la demande soit étudiée. Le mois d'ITT, lorsqu'il est en jeu, est une condition d'accès à la réparation intégrale. Ce n'est pas le mode de calcul de la somme.
+## L'ITT ne détermine pas le montant
+Aucune règle ne convertit un nombre de jours d'ITT en indemnité. Après une agression comme après un autre dommage corporel, l'indemnisation se discute poste par poste, à partir de la nomenclature Dintilhac et d'une expertise médicale. La Haute Autorité de santé distingue expressément l'ITT pénale du déficit fonctionnel temporaire, qui est la notion de droit civil.
+L'expertise, amiable ou judiciaire, décrit ce que les faits ont changé dans votre vie : la période de gêne avant la consolidation, les souffrances endurées, le préjudice esthétique temporaire, puis, si des séquelles demeurent, le déficit fonctionnel permanent et les conséquences sur les revenus, l'activité ou l'aide dont vous avez besoin. Le certificat d'ITT est une pièce du dossier. Il ne remplace pas ce descriptif. Voir l'expertise médicale et les postes de préjudice.
+Devant la CIVI, lorsque la réparation intégrale est ouverte, la commission retient ces postes. Lorsque seul un régime plus limité est ouvert, le chiffre d'ITT ne devient pas pour autant un prix à la journée. Dans les deux cas, le FGTI est l'organisme qui verse l'indemnité allouée par la commission. Rien, dans ces textes, ne permet d'annoncer un montant à l'avance.
+## À Marseille
+Pour une victime à Marseille, l'examen après une plainte a souvent lieu sur réquisition, auprès d'un médecin légiste d'une unité médico-judiciaire. Le cabinet de Maître Ilan Guedj, avocat au barreau de Marseille, est situé au 16 rue Breteuil, 13001 Marseille. Son activité est exclusivement consacrée au dommage corporel. Il défend uniquement des victimes. Le premier échange est gratuit et sans engagement ; le dossier peut aussi être étudié à distance. La demande d'indemnisation, lorsqu'elle passe par la commission, suit les règles de la page agression.
+Parler à un avocat
+Premier échange gratuit, 0 € d'avance. Le cabinet défend uniquement les victimes.
+Écrire au cabinet
+## Questions fréquentes
+### Qu'est-ce qu'une ITT après une agression ?
+C'est le nombre de jours pendant lesquels les blessures ou les troubles, physiques ou psychiques, gênent de façon notable les actes de la vie quotidienne. Le code pénal ne définit pas cette durée. La Haute Autorité de santé précise qu'elle n'est ni un arrêt de travail, ni réservée aux personnes qui ont un emploi.
+### Qui indique les jours d'ITT ?
+Le médecin qui examine la victime l'inscrit sur le certificat médical initial. Après une plainte, l'examen est souvent réalisé par un médecin légiste, dans une unité médico-judiciaire, sur réquisition. Cette durée est une appréciation médicale : la Haute Autorité de santé rappelle que le magistrat qualifie l'infraction et n'est pas lié par le chiffre du certificat.
+### À partir de combien de jours d'ITT les violences sont-elles un délit ?
+L'article 222-11 du code pénal vise les violences ayant entraîné une incapacité totale de travail pendant plus de huit jours. Huit jours exactement n'entrent pas dans cet article. Avec huit jours ou moins, ou sans incapacité, les faits peuvent tout de même être un délit si une circonstance de l'article 222-13 est réunie. Hors les cas des articles 222-13 et 222-14, l'article R. 625-1 punit d'une contravention de 5e classe les violences volontaires ayant entraîné une incapacité totale de travail inférieure ou égale à huit jours.
+### Une ITT courte empêche-t-elle l'indemnisation ?
+Non. Le seuil pénal de plus de huit jours et le seuil d'indemnisation ne sont pas les mêmes. L'article 706-3 du code de procédure pénale ouvre la réparation intégrale en cas de mort, d'incapacité permanente ou d'une incapacité totale de travail d'au moins un mois, et pour certaines infractions qu'il énumère, notamment sexuelles. En dessous d'un mois, une autre demande reste possible, sous conditions. Une ITT courte ne signifie pas qu'il n'y a rien à examiner.
+### Le nombre de jours d'ITT fixe-t-il le montant de l'indemnisation ?
+Non. L'indemnisation se discute poste par poste, selon la nomenclature Dintilhac, à partir de l'expertise : déficit fonctionnel temporaire, souffrances endurées, préjudice esthétique et, après consolidation, déficit fonctionnel permanent, pertes de gains ou aide humaine, lorsque ces postes existent. La Haute Autorité de santé distingue l'ITT pénale du déficit fonctionnel temporaire. Devant la commission d'indemnisation des victimes d'infractions, le mois d'ITT est une condition d'accès à la réparation intégrale, pas le calcul de la somme.
+## Vous avez un certificat d'ITT après une agression ?
+Avant de considérer que le chiffre inscrit sur le certificat règle la question, vous pouvez faire lire votre dossier : voir la page agression ou écrire au cabinet. Le premier échange est gratuit et sans engagement.
+## Sources
+- Code pénal, article 222-11, article 222-13, article R. 625-1
+- Code de procédure pénale, article 706-3 ; Service-public, fiche F2313
+- HAS, certificat médical initial concernant une personne victime de violences, recommandations, 2011
+- HAS, argumentaire du même certificat, 2011
+- HAS, infographie sur l'ITT, novembre 2019
+## Articles liés
+Page pivot
+Victime d'agression : droits, CIVI et FGTI
+Expertise
+Expertise médicale judiciaire ou amiable ?
+Indemnisation
+Les postes de préjudice après un dommage corporel
+### Consultation gratuite
+Analysez votre dossier avec un avocat en dommage corporel. 0€ d'avance.
+WhatsApp 06 63 46 59 84 Prendre rendez-vous
+Consultation gratuite · Honoraires au résultat
+Nos domaines
+Accident de la route Erreur médicale Agression Accident de la vie Accident de moto Piéton et cycliste Bouches-du-Rhône
+En parler
+Un certificat d'ITT
+## ne règle pas le dossier
+Le nombre de jours éclaire la qualification pénale et, parfois, l'accès à la commission. Il ne dit pas ce que chaque préjudice peut valoir. Le cabinet regarde votre situation avec vous, gratuitement et sans engagement.
 Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
 - Consultation gratuite
 - 0 € d'avance de frais

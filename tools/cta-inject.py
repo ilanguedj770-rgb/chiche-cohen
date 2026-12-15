@@ -191,6 +191,7 @@ BLOG = {
     "accident-trottinette-electrique-indemnisation": ("Accident de trottinette électrique&nbsp;?", "Conducteur ou piéton renversé, l'assureur à solliciter n'est pas toujours celui qu'on croit. Faites le point gratuitement sur votre situation."),
     "accident-velo-indemnisation": ("Cycliste renversé&nbsp;?", "Faites vérifier gratuitement l'offre de l'assureur ou la démarche en cours, avec un avocat qui défend uniquement les victimes."),
     "agression-victime-droits-recours": ("Victime d'une agression&nbsp;?", "La CIVI et le FGTI ont leurs propres règles et leurs propres délais. Un premier échange gratuit permet d'examiner votre dossier avant toute démarche."),
+    "itt-agression-indemnisation": ("Un certificat d'ITT après une agression&nbsp;?", "Le nombre de jours ne dit pas, à lui seul, ce qui peut être réparé. Un premier échange gratuit permet de regarder votre dossier."),
     "capitalisation-prejudice-euro-de-rente": ("L'offre capitalise un préjudice futur&nbsp;?", "Barème, taux, âge retenu&nbsp;: chaque paramètre change le montant. Faites vérifier gratuitement le calcul de l'assureur."),
     "carambolage-indemnisation": ("Blessé dans un carambolage&nbsp;?", "Plusieurs véhicules, plusieurs assureurs&nbsp;: faites le point gratuitement sur celui qui doit vous indemniser."),
     "coup-du-lapin-indemnisation": ("Entorse cervicale après un accident&nbsp;?", "Une blessure qualifiée de légère doit tout de même être évaluée poste par poste. Faites vérifier gratuitement l'offre de l'assureur."),
@@ -624,6 +625,7 @@ for _slug in ROUTE_DOSSIER | ROUTE_SANS_DOSSIER:
 for _slug in MEDICAL_SLUGS:
     MAILLAGE[_slug] = [("erreur-medicale", MEDICAL_PHRASES)]
 MAILLAGE["agression-victime-droits-recours"] = [("agression", AGRESSION_PHRASES)]
+MAILLAGE["itt-agression-indemnisation"] = [("agression", AGRESSION_PHRASES)]
 MAILLAGE["delai-prescription-accident-corporel"] = [
     ("accidents-route", ROUTE_PHRASES),
     ("erreur-medicale", MEDICAL_PHRASES),
