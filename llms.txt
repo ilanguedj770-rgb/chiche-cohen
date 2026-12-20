@@ -20,6 +20,7 @@ Chaque page du site commence par un bloc « En bref » (classe `geo-answer`) : u
 - Activité : droit du dommage corporel et indemnisation des victimes, exclusivement du côté des victimes (jamais pour un assureur)
 - Site : https://ig-avocat.com
 - Profil : https://ig-avocat.com/avocat-ilan-guedj
+- Compte X : https://x.com/Guedj_
 - Contact : https://ig-avocat.com/contact
 - Téléphone : 06 63 46 59 84
 - Email : contact@ig-avocat.com
