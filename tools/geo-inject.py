@@ -218,6 +218,7 @@ def practice():
         "knowsLanguage": ["fr-FR", "en"],
         "availableLanguage": ["fr", "en"],
         "memberOf": BARREAU,
+        "sameAs": PROFILES,
         "publishingPrinciples": f"{SITE}/mentions-legales",
         "hasOfferCatalog": OFFER_CATALOG,
         # Horaires du profil Google : lun–jeu 9 h–19 h, vendredi 9 h–17 h,

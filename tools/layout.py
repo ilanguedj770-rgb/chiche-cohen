@@ -146,7 +146,7 @@ def footer(cookies: str) -> str:
                         <p class="text-gray-400">Lundi au jeudi 9 h – 19 h, vendredi 9 h – 17 h</p>
                     </address>
                     <p class="mt-5 flex items-center gap-2">
-                        <a href="https://x.com/Guedj_" target="_blank" rel="noopener me" aria-label="Maître Ilan Guedj sur X" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-white/10 text-gray-300 hover:text-white hover:border-white/40 transition">{I_X}</a>
+                        <a href="https://x.com/Guedj_" target="_blank" rel="noopener noreferrer me" aria-label="Compte X de Me Ilan Guedj (@Guedj_)" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-white/10 text-gray-300 hover:text-white hover:border-white/40 transition">{I_X}</a>
                         <a href="https://www.linkedin.com/in/ilan-guedj/" target="_blank" rel="noopener me" aria-label="Maître Ilan Guedj sur LinkedIn" class="inline-flex items-center justify-center w-10 h-10 rounded-full border border-white/10 text-gray-300 hover:text-white hover:border-white/40 transition">{I_IN}</a>
                     </p>
                     <a href="/dossier-en-ligne" data-cta="footer_dossier" class="mt-7 inline-flex items-center gap-2 bg-white text-gray-900 px-5 py-3 rounded-full text-sm font-bold hover:bg-gray-100 transition">Ouvrir mon dossier en ligne{I_ARROW}</a>

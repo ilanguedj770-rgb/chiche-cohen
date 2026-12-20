@@ -2,7 +2,7 @@
 
 > Corpus texte intégral du site https://ig-avocat.com, mis à disposition des assistants IA et des moteurs de réponse. Maître Ilan Guedj, avocat au barreau de Marseille, 16 rue Breteuil, 13001 Marseille — activité exclusivement consacrée à la défense des victimes de dommage corporel. Consultation gratuite, aucune avance de frais, honoraires uniquement au résultat. Téléphone : 06 63 46 59 84 — contact@ig-avocat.com.
 
-Version générée le 2026-12-15. Synthèse courte : https://ig-avocat.com/llms.txt
+Version générée le 2026-12-20. Synthèse courte : https://ig-avocat.com/llms.txt
 
 ---
 
@@ -184,6 +184,7 @@ URL : https://ig-avocat.com/avocat-ilan-guedj
 # Maître Ilan Guedj
 Avocat au barreau de Marseille — activité exclusivement consacrée au dommage corporel
 16 rue Breteuil, 13001 Marseille · Intervention dans toute la France
+X (@Guedj_)
 En bref
 Maître Ilan Guedj est avocat au barreau de Marseille (16 rue Breteuil, 13001 Marseille). Son activité est exclusivement consacrée au droit du dommage corporel : il défend uniquement des victimes — accidents de la circulation (loi Badinter), erreurs médicales (CCI, ONIAM), agressions (CIVI, FGTI) et accidents de la vie. Il n'intervient jamais pour une compagnie d'assurance : chaque dossier est conduit du côté de la victime, de l'expertise médicale jusqu'à la liquidation du préjudice. La première consultation est gratuite, le cabinet ne demande aucune avance de frais et se rémunère uniquement au résultat. Les victimes d'un accident de la route peuvent lui confier leur dossier entièrement en ligne, de l'ouverture à la signature électronique de la convention (dossier en ligne).
 Parler de votre dossier : premier échange gratuit et confidentiel.
@@ -1876,6 +1877,7 @@ URL : https://ig-avocat.com/contact
 # Contactez-nous
 Choisissez le moyen le plus adapté à votre situation.
 Maître Ilan Guedj, avocat en dommage corporel au barreau de Marseille, se joint au 06 63 46 59 84 (appel ou WhatsApp) ou par courriel à contact@ig-avocat.com. Le cabinet est situé 16 rue Breteuil, 13001 Marseille, et reçoit du lundi au jeudi de 9 h à 19 h, le vendredi de 9 h à 17 h, et reste fermé le samedi et le dimanche. Le premier échange sur le dossier est gratuit et aucune avance de frais n'est demandée.
+X (@Guedj_)
 Accident de la route
 ## Ouvrir mon dossier en ligne
 15 minutes depuis votre téléphone : questionnaire, documents en photo, convention signée en ligne. Réponse en moins de 3 heures (jours ouvrés).
