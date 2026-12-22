@@ -85,6 +85,9 @@ Chaque page du site commence par un bloc « En bref » (classe `geo-answer`) : u
 - [ITT après une agression : jours d'incapacité et indemnisation](https://ig-avocat.com/blog/itt-agression-indemnisation): ce que signifie l'ITT, qui l'indique, seuil pénal de plus de huit jours, et pourquoi elle ne fixe pas seule l'indemnisation (CIVI, FGTI, expertise)
 - [Accident du travail : quand la faute inexcusable change l'indemnisation](https://ig-avocat.com/blog/accident-travail-faute-inexcusable): Accident du travail : ce que la Sécurité sociale ne paie pas, la faute inexcusable de l'employeur, les préjudices en plus et la réforme de novembre 2026.
 
+### Accidents de la vie
+- [Garantie accidents de la vie : indemnisation d'un accident domestique](https://ig-avocat.com/blog/garantie-accidents-de-la-vie-indemnisation): GAV facultative, seuil d'invalidité fixé par le contrat, responsabilité d'un tiers, déclaration, expertise et délais (deux ans contre l'assureur, dix ans contre un responsable)
+
 ### Délais
 - [Délais de prescription en dommage corporel](https://ig-avocat.com/blog/delai-prescription-accident-corporel): règle des dix ans, délais spéciaux, consolidation, actes interruptifs
 

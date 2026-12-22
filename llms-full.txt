@@ -2,7 +2,7 @@
 
 > Corpus texte intégral du site https://ig-avocat.com, mis à disposition des assistants IA et des moteurs de réponse. Maître Ilan Guedj, avocat au barreau de Marseille, 16 rue Breteuil, 13001 Marseille — activité exclusivement consacrée à la défense des victimes de dommage corporel. Consultation gratuite, aucune avance de frais, honoraires uniquement au résultat. Téléphone : 06 63 46 59 84 — contact@ig-avocat.com.
 
-Version générée le 2026-12-20. Synthèse courte : https://ig-avocat.com/llms.txt
+Version générée le 2026-12-22. Synthèse courte : https://ig-avocat.com/llms.txt
 
 ---
 
@@ -1000,6 +1000,8 @@ Frais médicaux non remboursés 100% récupérables
 Frais de tierce personne (aide à domicile) Inclus
 Préjudice moral et d'agrément Selon contrat
 Articles pour approfondir
+Garantie accidents de la vie : comment être indemnisé
+Seuil du contrat, tiers responsable, expertise et délais
 Combien pour un accident corporel ?
 Les montants réels d'indemnisation expliqués poste par poste
 Délais de prescription : ce que vous devez savoir
@@ -4860,6 +4862,109 @@ Tiers non assuré — Agissez
 Le responsable
 ## n'était pas assuré ?
 Un fonds existe pour cela. Encore faut-il saisir le bon interlocuteur, dans les bons délais, avec les bonnes pièces.
+Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
+- Consultation gratuite
+- 0 € d'avance de frais
+- Honoraires au résultat
+- Réponse rapide
+Vous préférez écrire ? Formulaire de contact
+WhatsApp Appeler RDV
+
+---
+
+## Garantie accidents de la vie : indemnisation d'un accident domestique
+URL : https://ig-avocat.com/blog/garantie-accidents-de-la-vie-indemnisation
+
+Accident de la vie
+# Garantie accidents de la vie : indemnisation d'un accident domestique
+Publié le 22 décembre 2026 9 min de lecture Maître Ilan Guedj
+Une question sur votre situation ? Premier échange gratuit et confidentiel.
+Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
+- Consultation gratuite
+- 0 € d'avance de frais
+- Honoraires au résultat
+- Réponse rapide
+La garantie accidents de la vie (GAV) est une assurance facultative. Elle peut indemniser un accident de la vie — chute, bricolage, sport, loisir — même lorsqu'aucun tiers n'est responsable. Ce qu'elle couvre, le seuil d'invalidité et le plafond dépendent du contrat. Service-public indique qu'une blessure légère peut ne pas ouvrir droit à indemnisation, et cite 30 % comme exemple de seuil dans les contrats labellisés. La DGCCRF relève que ces contrats jouent généralement à partir d'un taux d'invalidité, par exemple 5 %, 10 % ou 30 %. Si une personne est responsable, sa responsabilité civile est d'abord en cause, sans ce seuil. Un même préjudice ne se paie pas deux fois. Le délai de déclaration est fixé par le contrat et ne peut être inférieur à cinq jours ouvrés.
+Vous avez fait une chute chez vous, vous vous êtes blessé en bricolant ou pendant un loisir, et l'assureur vous parle d'un seuil, d'une expertise ou d'un refus ? La première question n'est pas le montant. C'est de savoir qui peut être tenu d'indemniser, et selon quelles règles.
+Ce guide explique ce qu'est la garantie accidents de la vie, ce qui change lorsqu'un tiers est responsable, le rôle de l'expertise et les délais à ne pas laisser passer. Il complète la page accident de la vie à Marseille. Il informe ; il ne remplace pas la lecture de votre contrat ni l'examen de votre dossier.
+## À retenir
+- →La GAV est facultative. Sans ce contrat, un accident sans responsable n'ouvre pas, à lui seul, un droit à indemnisation par une assurance.
+- →Le seuil d'intervention, les exclusions et le plafond se lisent dans le contrat. Ils ne sont pas les mêmes d'un assureur à l'autre.
+- →Si un tiers est responsable, sa responsabilité civile peut jouer même pour un préjudice léger. Le seuil de la GAV ne s'applique pas à cette action.
+- →L'indemnisation se discute à partir de l'expertise, poste par poste. Aucun texte ne fixe un barème unique pour la GAV.
+## Ce qu'est un accident de la vie courante
+La fiche Service-public F3077, vérifiée le 10 avril 2026, décrit l'accident de la vie courante comme un accident survenu dans la vie privée, en dehors des accidents de la circulation. Il peut se produire au domicile ou à l'extérieur, pendant les activités quotidiennes : une chute dans un escalier, une blessure en bricolant, un accident lors d'un cours de sport ou d'une activité de loisir.
+Lorsqu'un véhicule terrestre à moteur est impliqué, le régime de l'accident de la circulation peut s'appliquer. Ce n'est pas le sujet de ce guide : voir la page accident de la route. De même, un accident médical ou une agression suivent leurs propres règles, expliquées sur les pages erreur médicale et agression. La GAV peut, selon le contrat, viser certains de ces événements. Elle ne remplace pas l'examen du régime qui leur est propre.
+La même fiche distingue deux situations. S'il n'y a pas de tiers responsable, l'indemnisation dépend d'une assurance personnelle, comme une GAV. Si une personne est responsable, c'est elle ou son assureur de responsabilité civile qui doit réparer le dommage.
+## Ce que couvre la garantie accidents de la vie
+Service-public définit la GAV comme une assurance facultative qui permet d'être indemnisé en cas d'accident de la vie courante, même sans responsable. Les garanties varient selon les contrats. La couverture vise en général le souscripteur et, selon les conditions du contrat, les membres de son foyer. Certains contrats prévoient une limite d'âge à la souscription, souvent autour de 65 ans. Ce n'est pas une règle légale unique : c'est une clause à vérifier.
+La fiche cite notamment les accidents domestiques, les accidents de loisirs ou sportifs, et certains événements exceptionnels. Le contrat peut prévoir des exclusions, par exemple certains sports ou la faute intentionnelle. Avant de conclure qu'un refus est justifié, il faut lire ces clauses, et non seulement le nom commercial du contrat.
+En cas de blessures, Service-public indique que l'assurance peut indemniser notamment les souffrances physiques, l'incapacité permanente, le préjudice esthétique, les pertes de revenus et les frais d'assistance. En cas de décès, les proches peuvent être indemnisés pour les frais d'obsèques, le préjudice moral et les pertes de revenus. Ce qui est réellement garanti reste ce qui est prévu par le contrat souscrit. Voir aussi les droits des proches après un décès et l'indemnisation d'un enfant blessé.
+## Le seuil d'invalidité dépend du contrat
+Une blessure légère, sans séquelles importantes, peut ne pas ouvrir droit à indemnisation avec une GAV. Service-public précise que le taux d'atteinte à l'intégrité physique et psychique (AIPP) est souvent déterminant, parce que l'indemnisation dépend souvent d'un seuil minimum prévu par le contrat. Elle donne l'exemple de 30 % dans les contrats labellisés GAV.
+La DGCCRF, dans sa fiche sur l'assurance scolaire écrite le 2 décembre 2026, indique que les contrats de garantie des accidents de la vie jouent généralement à partir d'un certain taux d'invalidité, par exemple 5 %, 10 % ou 30 %. Elle précise aussi que l'assurance multirisque habitation couvre la responsabilité civile de l'enfant pour les dommages causés à autrui, et qu'elle ne couvre pas les dommages corporels subis par l'enfant. Ces contrats de GAV permettent, selon la même fiche, une indemnisation selon les règles du droit commun, comme le déciderait un tribunal si un responsable était à l'origine de l'accident, y compris le prix de la douleur, le préjudice esthétique, le préjudice d'agrément et, en cas de décès, le préjudice moral de la famille.
+L'article L. 131-1 du code des assurances dispose qu'en matière d'assurance contre les accidents atteignant les personnes, les sommes assurées sont fixées par le contrat. Il n'existe donc pas de montant légal à annoncer à l'avance. Le taux d'AIPP retenu par le médecin de l'assureur se discute : voir le déficit fonctionnel permanent et le médecin-recours.
+Votre assureur oppose un seuil ou une offre ?
+Le contrat, le taux d'invalidité et l'expertise se lisent ensemble. Un premier échange gratuit permet de regarder votre dossier.
+Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
+- Consultation gratuite
+- 0 € d'avance de frais
+- Honoraires au résultat
+- Réponse rapide
+Vous préférez écrire ? Formulaire de contact
+## Quand un tiers est responsable
+Si une personne a causé l'accident, les articles 1240 et 1241 du code civil obligent celui par la faute, la négligence ou l'imprudence duquel le dommage est arrivé à le réparer. L'article 1242 ajoute la responsabilité du fait des personnes dont on doit répondre et des choses que l'on a sous sa garde. Service-public rappelle ce principe de responsabilité civile, et précise que, contrairement à la GAV, il n'y a pas alors de seuil minimum d'invalidité : même un préjudice léger peut être indemnisé.
+Les deux voies peuvent se présenter dans le même accident : une demande contre le responsable, et une déclaration à votre propre GAV si le contrat le prévoit. Elles ne s'additionnent pas librement. Service-public indique que l'on ne peut pas être indemnisé deux fois pour un même préjudice, et que les sommes déjà versées par la Sécurité sociale, la mutuelle ou une assurance sont prises en compte. L'assureur de responsabilité civile vérifie la responsabilité, organise une expertise, évalue les préjudices et propose une indemnisation. Cette proposition se lit poste par poste : voir les postes de préjudice.
+## Déclarer l'accident, puis l'expertise
+L'article L. 113-2 du code des assurances oblige l'assuré à donner avis à l'assureur, dès qu'il en a connaissance et au plus tard dans le délai fixé par le contrat, de tout sinistre de nature à entraîner la garantie. Ce délai ne peut être inférieur à cinq jours ouvrés. Service-public indique que la déclaration comporte les circonstances de l'accident, la nature des blessures et les conséquences subies. Lorsqu'une clause de déchéance pour déclaration tardive existe, elle ne peut être opposée que si l'assureur établit que le retard lui a causé un préjudice, et elle ne peut pas l'être si le retard est dû à un cas fortuit ou de force majeure.
+Avant de proposer une indemnisation, l'assureur organise une expertise médicale lorsque l'accident a entraîné des blessures importantes. Le médecin qu'il désigne examine les blessures, leur évolution, les séquelles et leur impact sur la vie personnelle et professionnelle, et fixe notamment le taux d'AIPP. L'évaluation définitive a lieu à la consolidation, lorsque l'état est stabilisé. Avant cela, une expertise provisoire peut permettre une avance.
+Si vous n'êtes pas d'accord avec les conclusions, Service-public indique que vous pouvez demander une contre-expertise, vous faire assister par votre propre médecin, ou engager une procédure d'arbitrage ou judiciaire. Les contrats prévoient souvent les conditions de contestation. Préparer l'examen et se faire assister change la discussion : voir l'expertise médicale et la préparation de l'expertise.
+## Deux délais à ne pas confondre
+L'action contre votre assureur et l'action contre un responsable ne suivent pas le même délai. L'article L. 114-1 du code des assurances prescrit par deux ans, à compter de l'événement qui y donne naissance, les actions dérivant d'un contrat d'assurance. En cas de sinistre, ce délai ne court que du jour où les intéressés en ont eu connaissance, s'ils prouvent qu'ils l'ont ignoré jusque-là. Dans les contrats d'assurance contre les accidents atteignant les personnes, la prescription est portée à dix ans lorsque les bénéficiaires sont les ayants droit de l'assuré décédé.
+L'article L. 114-2 prévoit que la prescription est interrompue par les causes ordinaires d'interruption et par la désignation d'experts à la suite d'un sinistre. Elle peut aussi être interrompue par l'envoi d'une lettre recommandée ou d'un envoi recommandé électronique, avec accusé de réception, adressé par l'assuré à l'assureur en ce qui concerne le règlement de l'indemnité.
+L'action en responsabilité née d'un dommage corporel, engagée par la victime directe ou indirecte, se prescrit pour sa part par dix ans à compter de la consolidation du dommage initial ou aggravé, selon l'article 2226 du code civil. Le délai de deux ans du contrat d'assurance ne se confond donc pas avec ce délai de dix ans. Le détail des prescriptions est sur la page délais de prescription.
+## À Marseille
+Pour une victime à Marseille, la démarche commence souvent par la déclaration à l'assureur, le certificat médical et la lecture du seuil inscrit au contrat. Le cabinet de Maître Ilan Guedj, avocat au barreau de Marseille, est situé au 16 rue Breteuil, 13001 Marseille. Son activité est exclusivement consacrée au dommage corporel. Il défend uniquement des victimes. Le premier échange est gratuit et sans engagement ; le dossier peut aussi être étudié à distance. La page accidents de la vie présente ce domaine d'intervention.
+Parler à un avocat
+Premier échange gratuit, 0 € d'avance. Le cabinet défend uniquement les victimes.
+Écrire au cabinet
+## Questions fréquentes
+### Qu'est-ce qu'une garantie accidents de la vie ?
+C'est une assurance facultative qui peut indemniser un accident de la vie courante, même lorsqu'aucun tiers n'est responsable. Service-public précise que les garanties varient selon les contrats. Les sommes assurées, en assurance contre les accidents atteignant les personnes, sont fixées par le contrat.
+### La GAV indemnise-t-elle même sans responsable ?
+Oui, si le contrat a été souscrit et si ses conditions sont remplies. Sans assurance personnelle couvrant ce risque, l'absence de responsable ne crée pas, à elle seule, un droit à indemnisation par un assureur. Une blessure légère sans séquelles importantes peut ne pas ouvrir droit à indemnisation avec une GAV.
+### À partir de quel taux d'invalidité la GAV intervient-elle ?
+Il n'y a pas de seuil légal unique. Le seuil est celui du contrat. Service-public cite 30 % comme exemple dans les contrats labellisés GAV. La DGCCRF indique que ces contrats jouent généralement à partir d'un certain taux d'invalidité, par exemple 5 %, 10 % ou 30 %. Le taux d'AIPP est fixé après expertise, en principe à la consolidation.
+### Que faire si un tiers est responsable de l'accident ?
+La responsabilité civile du tiers, ou de son assureur, est alors en cause. Les articles 1240, 1241 et 1242 du code civil fondent cette réparation. Service-public précise qu'il n'y a pas, dans ce cas, de seuil minimum d'invalidité. Un même préjudice ne peut pas être indemnisé deux fois : les sommes déjà versées sont prises en compte.
+### Dans quel délai déclarer l'accident et agir contre l'assureur ?
+La déclaration se fait dans le délai fixé par le contrat, qui ne peut être inférieur à cinq jours ouvrés. Les actions dérivant du contrat d'assurance sont en principe prescrites par deux ans. Ce délai peut être interrompu, notamment par la désignation d'experts ou par une lettre recommandée de l'assuré à l'assureur pour le règlement de l'indemnité. L'action contre un responsable, pour un dommage corporel, se prescrit par dix ans à compter de la consolidation.
+## Votre assureur oppose un seuil ou une offre ?
+Avant d'accepter un refus ou une proposition, vous pouvez faire lire le contrat, le rapport d'expertise et l'offre : voir la page accident de la vie ou écrire au cabinet. Le premier échange est gratuit et sans engagement.
+## Sources
+- Service-public, accident de la vie courante : indemnisation par l'assurance, fiche F3077, vérifiée le 10 avril 2026
+- DGCCRF, assurance scolaire, écrite le 2 décembre 2026
+- Code des assurances, article L. 113-2, article L. 114-1, article L. 114-2, article L. 131-1
+- Code civil, article 1240, article 1241, article 1242, article 2226
+## Articles liés
+Indemnisation
+Les postes de préjudice après un dommage corporel
+Expertise
+Expertise médicale judiciaire ou amiable ?
+Médecin
+Le médecin-recours, allié de la victime
+Délais
+Délais de prescription en dommage corporel
+### Consultation gratuite
+Analysez votre dossier avec un avocat en dommage corporel. 0€ d'avance.
+WhatsApp 06 63 46 59 84 Prendre rendez-vous
+Consultation gratuite · Honoraires au résultat
+Nos domaines
+Accident de la route Erreur médicale Agression Accident de la vie Accident de moto Piéton et cycliste Bouches-du-Rhône
+En parler
+Un seuil ou une offre
+## se lisent dans le contrat
+Le nom du contrat ne dit pas, à lui seul, si la garantie joue ni ce que chaque préjudice peut valoir. Le cabinet regarde votre situation avec vous, gratuitement et sans engagement.
 Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
 - Consultation gratuite
 - 0 € d'avance de frais

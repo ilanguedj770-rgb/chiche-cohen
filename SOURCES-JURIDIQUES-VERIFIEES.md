@@ -42,6 +42,21 @@ Préfixe : `https://www.legifrance.gouv.fr/`
 | C. route L324-2 | `codes/article_lc/LEGIARTI000033460260` | Circulation sans assurance : 3 750 € d'amende (vérifié le 25 septembre 2026) |
 | Décret n° 2025-33 du 9 janvier 2025 (inter-files) | `jorf/id/JORFTEXT000050962717` | Insère l'article R. 412-11-3 : circulation en inter-files des véhicules L3e ou L5e d'un mètre de large au plus, sur autoroutes et routes à deux chaussées séparées (au moins deux voies, vitesse maximale autorisée ≥ 70 km/h, même si abaissée localement), files ininterrompues, entre les deux files les plus à gauche ; 50 km/h au plus, 30 km/h si une file est à l'arrêt ; reprise de la file lorsque les véhicules d'au moins une des deux files roulent plus vite ; contravention de 4e classe et retrait de 3 points. Entrée en vigueur le lendemain de la publication (JORF du 10 janvier 2025). Ouvert sur Légifrance le 21 octobre 2026. |
 
+## Accidents de la vie
+
+Contrôlés le 22 décembre 2026. Légifrance en direct renvoyait un contrôle Cloudflare. Les articles du code des assurances et les articles 1240, 1241 et 2226 ont été lus sur les captures archive.org indiquées. L'article 1242, version en vigueur depuis le 25 juin 2025, a été lu sur la page Légifrance `codes/article_lc/LEGIARTI000051786000` (texte intégral récupéré le 22 décembre 2026 ; la capture archive.org de mars 2025 montrait encore la version antérieure, identique sur la première phrase).
+
+| Texte | Lien | Teneur vérifiée |
+|---|---|---|
+| C. assur. L114-1 | `codes/article_lc/LEGIARTI000044607740` | Version en vigueur depuis le 30 décembre 2021. Actions dérivant d'un contrat d'assurance prescrites par deux ans à compter de l'événement. En cas de sinistre, le délai ne court que du jour où les intéressés en ont eu connaissance, s'ils prouvent qu'ils l'ont ignoré. Prescription portée à dix ans, dans les contrats d'assurance contre les accidents atteignant les personnes, lorsque les bénéficiaires sont les ayants droit de l'assuré décédé. Capture archive.org du 19 juillet 2024 |
+| C. assur. L114-2 | `codes/article_lc/LEGIARTI000035731305` | Version en vigueur depuis le 1er avril 2018. Prescription interrompue par les causes ordinaires et par la désignation d'experts à la suite d'un sinistre ; aussi par lettre recommandée ou envoi recommandé électronique avec accusé de réception, de l'assuré à l'assureur pour le règlement de l'indemnité. Capture archive.org du 27 janvier 2024 |
+| C. assur. L131-1 | `codes/article_lc/LEGIARTI000038611256` | En assurance contre les accidents atteignant les personnes, les sommes assurées sont fixées par le contrat. Capture archive.org du 17 août 2025 |
+| C. civ. 1240 | `codes/article_lc/LEGIARTI000032041571` | Tout fait quelconque de l'homme qui cause à autrui un dommage oblige celui par la faute duquel il est arrivé à le réparer. Capture archive.org du 27 février 2025 |
+| C. civ. 1241 | `codes/article_lc/LEGIARTI000032041565` | Responsabilité du dommage causé par négligence ou imprudence. Capture archive.org du 14 janvier 2025 |
+| C. civ. 1242 | `codes/article_lc/LEGIARTI000051786000` | Version en vigueur depuis le 25 juin 2025. Responsabilité du fait des personnes dont on doit répondre et des choses que l'on a sous sa garde |
+| Service-public F3077 | `https://www.service-public.fr/particuliers/vosdroits/F3077` | Vérifiée le 10 avril 2026. Accident de la vie courante hors circulation. GAV facultative, garanties selon le contrat. Déclaration généralement sous 5 jours ouvrés. Seuil souvent prévu au contrat, exemple 30 % pour les contrats labellisés. Pas de seuil minimum si un tiers est responsable. Pas de double indemnisation du même préjudice |
+| DGCCRF, assurance scolaire | `https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/assurance-scolaire` | Écrite le 2 décembre 2026. Contrats GAV : seuil d'invalidité généralement 5 %, 10 % ou 30 % par exemple ; indemnisation selon le droit commun. La multirisque habitation ne couvre pas les dommages corporels subis par l'enfant |
+
 ## Prescription
 
 | Texte | Lien | Teneur vérifiée |

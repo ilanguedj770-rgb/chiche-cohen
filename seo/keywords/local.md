@@ -14,3 +14,5 @@
 - `/accident-moto-marseille`
 - `/pieton-cycliste-marseille`
 - `/avocat-ilan-guedj`
+- `/accidents-vie` — page d'argent accident de la vie
+- `/blog/garantie-accidents-de-la-vie-indemnisation` — GAV, seuil du contrat, tiers responsable, délais. Intention distincte de la page d'argent.
