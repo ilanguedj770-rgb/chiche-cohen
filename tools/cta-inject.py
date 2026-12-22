@@ -203,6 +203,7 @@ BLOG = {
     "erreur-medicale-droits-victime": ("Vous pensez avoir été victime d'une erreur médicale&nbsp;?", "CCI, ONIAM ou tribunal&nbsp;: faites examiner gratuitement votre situation avant de choisir la procédure."),
     "expertise-medicale-judiciaire": ("Vous êtes convoqué à une expertise médicale&nbsp;?", "Amiable ou judiciaire, une expertise se prépare en amont. Parlons-en gratuitement avant la date."),
     "faute-conducteur-victime-indemnisation": ("L'assureur invoque votre faute de conducteur&nbsp;?", "Une faute ne prive pas automatiquement de toute indemnisation. Faites vérifier gratuitement la position de l'assureur."),
+    "garantie-accidents-de-la-vie-indemnisation": ("Votre assureur oppose un seuil ou une offre&nbsp;?", "Le contrat, le taux d'invalidité et l'expertise se lisent ensemble. Un premier échange gratuit permet de regarder votre dossier."),
     "fonds-garantie-conducteur-non-assure": ("Le responsable n'était pas assuré&nbsp;?", "Le Fonds de garantie peut prendre le relais, sous conditions et dans des délais précis. Faites le point gratuitement."),
     "incidence-professionnelle": ("L'accident a changé votre vie professionnelle&nbsp;?", "Pénibilité, reclassement, dévalorisation sur le marché du travail&nbsp;: faites vérifier gratuitement que ce poste est bien pris en compte."),
     "indemnisation-accident-corporel": ("Vous voulez savoir ce que doit couvrir votre indemnisation&nbsp;?", "Chaque poste de préjudice compte. Faites vérifier gratuitement l'évaluation de votre dossier."),
@@ -616,6 +617,11 @@ FALLBACKS = {
         ("/agression", "la demande d'indemnisation après une agression"),
         ("/agression", "les délais devant la commission"),
     ],
+    "accidents-vie": [
+        ("/accidents-vie", "avocat accident de la vie à Marseille"),
+        ("/accidents-vie", "la garantie accidents de la vie"),
+        ("/accidents-vie", "l'indemnisation d'un accident domestique"),
+    ],
 }
 
 MAILLAGE = {}
@@ -626,6 +632,10 @@ for _slug in MEDICAL_SLUGS:
     MAILLAGE[_slug] = [("erreur-medicale", MEDICAL_PHRASES)]
 MAILLAGE["agression-victime-droits-recours"] = [("agression", AGRESSION_PHRASES)]
 MAILLAGE["itt-agression-indemnisation"] = [("agression", AGRESSION_PHRASES)]
+MAILLAGE["garantie-accidents-de-la-vie-indemnisation"] = [("accidents-vie", [
+    "garantie des accidents de la vie", "garantie accidents de la vie",
+    "accident de la vie", "accident domestique",
+])]
 MAILLAGE["delai-prescription-accident-corporel"] = [
     ("accidents-route", ROUTE_PHRASES),
     ("erreur-medicale", MEDICAL_PHRASES),
