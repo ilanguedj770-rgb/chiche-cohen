@@ -161,3 +161,9 @@ repris ; le barème lui-même n'est pas reproduit.
 - Cass., ch. mixte, 25 mars 2022, n° 20-15.624, publié — préjudice d'angoisse de mort imminente — `courdecassation.fr/decision/623d6dae1343c305763c96cd` (JURITEXT000045422192)
 - Cass., ch. mixte, 25 mars 2022, n° 20-17.072, publié — préjudice d'attente et d'inquiétude des proches — `courdecassation.fr/decision/623d6dae1343c305763c96cc` (JURITEXT000045422189)
 - Cass., ch. mixte, 29 mai 2026, n° 24-17.384, publié — préjudice d'anxiété — cité par le rapport (note 64), arrêt non ouvert.
+
+## FGAO : délais de forclusion (28 décembre 2026)
+
+- C. assur. R. 421-12 — 3 ans pour saisir le Fonds (responsable inconnu), 5 ans pour avoir conclu un accord ou agi en justice, forclusion. Texte lu dans les deux décisions ci-dessous. Légifrance inaccessible (contrôle anti-robot) : identifiant non ouvert, donc non cité dans les pages.
+- Cass. 2e civ., 17 déc. 2026, n° 25-14.182, publié — délais applicables à l'aggravation, à compter de sa connaissance — `courdecassation.fr/decision/6b23b78b6c2e17781235737e`, lu en entier.
+- CA Aix-en-Provence, 13 avr. 2023, n° 22/15389 — forclusion malgré les offres du Fonds et les négociations — `courdecassation.fr/decision/6438f201a942a604f5e93289`, lu en entier (Legal Data Hunter).

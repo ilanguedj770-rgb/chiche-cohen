@@ -2,7 +2,7 @@
 
 > Corpus texte intégral du site https://ig-avocat.com, mis à disposition des assistants IA et des moteurs de réponse. Maître Ilan Guedj, avocat au barreau de Marseille, 16 rue Breteuil, 13001 Marseille — activité exclusivement consacrée à la défense des victimes de dommage corporel. Consultation gratuite, aucune avance de frais, honoraires uniquement au résultat. Téléphone : 06 63 46 59 84 — contact@ig-avocat.com.
 
-Version générée le 2026-12-22. Synthèse courte : https://ig-avocat.com/llms.txt
+Version générée le 2026-12-28. Synthèse courte : https://ig-avocat.com/llms.txt
 
 ---
 
@@ -2357,7 +2357,7 @@ URL : https://ig-avocat.com/blog/accident-delit-fuite-indemnisation
 Accident de la route · Fonds de garantie · Guide 2026
 # Délit de fuite : comment être indemnisé si le responsable n'est pas retrouvé ?
 Le fait que le responsable d'un accident prenne la fuite ou demeure inconnu n'empêche pas l'indemnisation du dommage corporel. Le Fonds de garantie des assurances obligatoires de dommages peut intervenir lorsque le responsable est inconnu ou non assuré, sous les conditions prévues par les textes. La matérialité de l'accident doit alors être établie : plainte, procès-verbal, témoignages, photographies et certificat médical initial se réunissent dans les premiers jours, pas après.
-Publié le 17 septembre 2026 8 min de lecture Maître Ilan Guedj
+Publié le 17 septembre 2026 · Mis à jour le 28 décembre 2026 8 min de lecture Maître Ilan Guedj
 Une question sur votre situation ? Premier échange gratuit et confidentiel.
 Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
 - Consultation gratuite
@@ -2407,6 +2407,10 @@ Responsable connu mais non assuré ou insolvable
 Dommages matériels uniquement
 1 an à compter de l'accident
 Source : Service-public.fr — indemnisation par le Fonds de garantie (fiche vérifiée le 6 février 2026).
+Saisir le Fonds ne suffit pas : il y a un second délai, de 5 ans. Dans les cinq ans de l'accident, si le responsable est inconnu, la victime doit avoir conclu un accord avec le Fonds ou l'avoir assigné en justice. Si le responsable est connu, elle doit, dans ce même délai, avoir transigé avec lui ou engagé une action contre lui.
+Négocier n'arrête pas ce délai. La cour d'appel d'Aix-en-Provence l'a jugé pour une victime qui avait reçu des offres du Fonds, mais l'avait assigné plus de cinq ans après l'accident : son action était perdue (13 avril 2023, n° 22/15389).
+En cas d'aggravation, les mêmes délais s'appliquent. Ils courent alors du jour où la victime a eu connaissance de l'aggravation en lien avec l'accident (Cass. 2e civ., 17 décembre 2026, n° 25-14.182, publié au Bulletin).
+Deux tempéraments existent : les délais ne courent que du jour où la victime a connu son dommage, si elle prouve l'avoir ignoré jusque-là, et la forclusion est écartée si elle prouve avoir été dans l'impossibilité d'agir (article R. 421-12 du code des assurances).
 Le dossier doit donc être constitué dès maintenant, plutôt que reporté à une identification qui peut ne jamais intervenir. Les conditions détaillées figurent sur le site du Fonds de garantie des assurances obligatoires de dommages.
 ## 7. Après l'indemnisation : le recours du Fonds
 Lorsque le responsable est retrouvé par la suite, le Fonds exerce contre lui un recours pour récupérer les sommes versées. Cela ne concerne pas la victime, qui reste indemnisée : c'est une affaire entre le Fonds et le responsable.
@@ -2431,7 +2435,7 @@ Le dossier est plus difficile, mais pas nécessairement perdu. Les constatations
 ### Mon véhicule est détruit : sera-t-il indemnisé aussi ?
 Pas dans les mêmes conditions. La prise en charge des dommages matériels par le Fonds est plus restrictive que celle du dommage corporel, en particulier lorsque le véhicule responsable n'a pas été identifié. Les deux volets doivent être examinés séparément.
 ### Faut-il attendre que la police retrouve le conducteur ?
-Non. Lorsque le responsable reste inconnu, le Fonds de garantie doit être saisi dans les trois ans suivant l'accident, et le non-respect de ce délai fait perdre le droit à indemnisation. Le dossier doit être constitué immédiatement, indépendamment d'une enquête qui peut ne jamais aboutir.
+Non. Lorsque le responsable reste inconnu, le Fonds de garantie doit être saisi dans les trois ans suivant l'accident, puis un accord doit être conclu avec lui, ou une action engagée, dans les cinq ans de l'accident. Le non-respect de ces délais fait perdre le droit à indemnisation. Le dossier doit être constitué immédiatement, indépendamment d'une enquête qui peut ne jamais aboutir.
 ## Articles liés
 Page pivot
 Accident de la route : qui est indemnisé et dans quels délais ?
@@ -3835,7 +3839,7 @@ URL : https://ig-avocat.com/blog/delai-prescription-accident-corporel
 
 Prescription
 # Quels sont les délais pour agir après un accident corporel ?
-Publié le 17 février 2026 · Mis à jour le 22 septembre 2026 9 min de lecture Maître Ilan Guedj
+Publié le 17 février 2026 · Mis à jour le 28 décembre 2026 9 min de lecture Maître Ilan Guedj
 Une question sur votre situation ? Premier échange gratuit et confidentiel.
 Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
 - Consultation gratuite
@@ -3882,6 +3886,10 @@ Fonds de garantie automobile (FGAO) : responsable inconnu
 3 ans
 Date de l'accident
 Service-public.fr, fiche F2679
+FGAO : accord conclu ou action en justice engagée
+5 ans
+Date de l'accident. Les négociations n'arrêtent pas ce délai
+art. R. 421-12 C. assur., cité par Cass. 2e civ., 17 déc. 2026, n° 25-14.182
 FGAO : responsable connu mais non assuré ou insolvable
 1 an
 Décision de justice définitive ou transaction signée
@@ -3932,6 +3940,7 @@ Vous préférez écrire ? Formulaire de contact
 La consolidation est le moment où l'état de santé de la victime est considéré comme stabilisé : les lésions ont pris un caractère permanent et n'évoluent plus. La date de consolidation est fixée par le médecin expert lors de l'expertise médicale. C'est à partir de cette date que le délai de 10 ans commence à courir.
 Cette notion est cruciale parce qu'elle peut retarder significativement le point de départ de la prescription. Un accident survenu en 2016 dont les séquelles ne se sont stabilisées qu'en 2022 ouvre un délai d'action jusqu'en 2032. Une victime qui n'a jamais fait l'objet d'une expertise formelle peut techniquement ne pas encore être prescrite.
 Attention aux aggravations : si votre état de santé s'aggrave après une première consolidation, une nouvelle consolidation peut être constatée, ouvrant un nouveau délai pour les préjudices nés de cette aggravation. L'article 2226 du code civil précise que les actions en réparation d'un dommage corporel sont prescrites par dix ans à compter de la date de la consolidation du dommage initial ou aggravé.
+Exception : le Fonds de garantie automobile. Face au FGAO, l'aggravation n'ouvre pas dix ans. Les délais de 3 ans et de 5 ans s'appliquent aussi, à compter du jour où la victime a eu connaissance de l'aggravation en lien avec l'accident (Cass. 2e civ., 17 décembre 2026, n° 25-14.182, publié au Bulletin).
 Il n'existe pas de définition légale unique de la consolidation. C'est une notion médicale que les experts apprécient au cas par cas. En cas de contestation de la date de consolidation, votre médecin expert peut formuler des réserves et demander un délai supplémentaire d'observation.
 ## 5. Ce qui interrompt ou suspend la prescription
 L'interruption efface le délai déjà écoulé et en fait courir un nouveau. La suspension arrête le délai sans effacer le temps déjà couru. Les causes d'interruption sont limitativement prévues par les articles 2240 à 2246 du code civil.
@@ -4763,7 +4772,7 @@ URL : https://ig-avocat.com/blog/fonds-garantie-conducteur-non-assure
 Accident de la route · Fonds de garantie · Guide 2026
 # Accident avec un conducteur non assuré : qui indemnise la victime ?
 L'absence d'assurance du responsable ne signifie pas que la victime restera sans indemnisation. Le Fonds de garantie des assurances obligatoires de dommages peut intervenir lorsque le responsable n'est pas assuré ou, dans certaines hypothèses, n'est pas identifié. Son intervention est encadrée : nature des dommages, circonstances, situation du responsable, délais et démarches doivent être vérifiés — et le dommage corporel y est mieux pris en charge que les dommages aux biens.
-Publié le 17 septembre 2026 7 min de lecture Maître Ilan Guedj
+Publié le 17 septembre 2026 · Mis à jour le 28 décembre 2026 7 min de lecture Maître Ilan Guedj
 Une question sur votre situation ? Premier échange gratuit et confidentiel.
 Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
 - Consultation gratuite
@@ -4811,6 +4820,10 @@ Responsable connu mais non assuré ou insolvable
 Dommages matériels uniquement
 1 an à compter de l'accident
 Source : Service-public.fr — indemnisation par le Fonds de garantie (fiche vérifiée le 6 février 2026).
+Saisir le Fonds ne suffit pas : il y a un second délai, de 5 ans. Dans les cinq ans de l'accident, si le responsable est inconnu, la victime doit avoir conclu un accord avec le Fonds ou l'avoir assigné en justice. Si le responsable est connu, elle doit, dans ce même délai, avoir transigé avec lui ou engagé une action contre lui.
+Négocier n'arrête pas ce délai. La cour d'appel d'Aix-en-Provence l'a jugé pour une victime qui avait reçu des offres du Fonds, mais l'avait assigné plus de cinq ans après l'accident : son action était perdue (13 avril 2023, n° 22/15389).
+En cas d'aggravation, les mêmes délais s'appliquent. Ils courent alors du jour où la victime a eu connaissance de l'aggravation en lien avec l'accident (Cass. 2e civ., 17 décembre 2026, n° 25-14.182, publié au Bulletin).
+Deux tempéraments existent : les délais ne courent que du jour où la victime a connu son dommage, si elle prouve l'avoir ignoré jusque-là, et la forclusion est écartée si elle prouve avoir été dans l'impossibilité d'agir (article R. 421-12 du code des assurances).
 ## 6. Le recours du Fonds contre le responsable
 Une fois la victime indemnisée, le Fonds se retourne contre le conducteur non assuré pour récupérer les sommes versées. Cette phase ne concerne pas la victime : son indemnisation n'est pas suspendue à la solvabilité du responsable.
 ## 7. Vos propres garanties peuvent aussi jouer
