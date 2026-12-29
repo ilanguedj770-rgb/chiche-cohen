@@ -7,6 +7,7 @@
 ## Pages satellites
 - `/blog/infection-nosocomiale-indemnisation`
 - `/blog/oniam-referentiel-tribunal-alea-therapeutique`
+- `/blog/porter-plainte-erreur-medicale` — intention distincte : comment porter plainte (procureur, hôpital, clinique, médecin) et délais ; le pivot reste « que faire, droits, CCI, ONIAM, preuve »
 
 ## Réponses `content/geo/` rattachées
 - 08-infection-nosocomiale

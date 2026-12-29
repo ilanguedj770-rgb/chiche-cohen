@@ -2,7 +2,7 @@
 
 > Corpus texte intégral du site https://ig-avocat.com, mis à disposition des assistants IA et des moteurs de réponse. Maître Ilan Guedj, avocat au barreau de Marseille, 16 rue Breteuil, 13001 Marseille — activité exclusivement consacrée à la défense des victimes de dommage corporel. Consultation gratuite, aucune avance de frais, honoraires uniquement au résultat. Téléphone : 06 63 46 59 84 — contact@ig-avocat.com.
 
-Version générée le 2026-12-28. Synthèse courte : https://ig-avocat.com/llms.txt
+Version générée le 2026-12-29. Synthèse courte : https://ig-avocat.com/llms.txt
 
 ---
 
@@ -641,7 +641,7 @@ Expertise
 Avocat erreur
 médicale
 # à Marseille.
-Rédigé par Maître Ilan Guedj, avocat au barreau de Marseille depuis 2023 · mis à jour le 9 décembre 2026
+Rédigé par Maître Ilan Guedj, avocat au barreau de Marseille depuis 2023 · mis à jour le 29 décembre 2026
 Infections, aléas, fautes. La médecine a ses limites, vos droits non.
 Premier échange gratuit et confidentiel avec Maître Ilan Guedj.
 Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
@@ -715,7 +715,7 @@ La Commission de Conciliation et d'Indemnisation (CCI) offre une procédure grat
 ### Expertise médicale et évaluation des préjudices
 L'expertise médicale évalue tous vos préjudices selon la Nomenclature Dintilhac : Déficit Fonctionnel Temporaire, Déficit Fonctionnel Permanent, souffrances endurées, préjudice esthétique, perte de gains professionnels, frais de tierce personne. Nous intervenons lors de l'expertise pour défendre vos intérêts face à l'expert.
 ### Action judiciaire si nécessaire
-Si la CCI refuse, si l'avis est défavorable ou si l'offre est insuffisante, nous saisissons le tribunal judiciaire (faute d'un praticien libéral) ou le tribunal administratif (faute d'un service public hospitalier). La prescription est de 10 ans à compter de la consolidation du dommage — voir notre guide sur les délais pour porter plainte et agir en indemnisation.
+Si la CCI refuse, si l'avis est défavorable ou si l'offre est insuffisante, nous saisissons le tribunal judiciaire (faute d'un praticien libéral) ou le tribunal administratif (faute d'un service public hospitalier). La prescription est de 10 ans à compter de la consolidation du dommage — voir notre guide sur les délais pour porter plainte et agir en indemnisation et le guide porter plainte pour erreur médicale.
 ### Erreurs médicales les plus fréquentes
 • Erreur ou retard de diagnostic (cancer, AVC, infarctus)
 • Complication chirurgicale évitable
@@ -739,6 +739,8 @@ Médecin-recours : pourquoi indispensable
 Le rôle clé du médecin-conseil de victime dans votre dossier
 Combien pour un accident corporel ?
 Les postes d'indemnisation que vous pouvez réclamer
+Porter plainte pour erreur médicale
+Démarches contre un hôpital, une clinique ou un médecin, et délais
 Résultat concret
 ## Ce que nous avons obtenu.
 Aléa thérapeutique · Jugement du 24 septembre 2026
@@ -4155,7 +4157,7 @@ URL : https://ig-avocat.com/blog/erreur-medicale-droits-victime
 Erreur médicale
 # Erreur médicale : vos droits, délais, preuve et recours
 CCI, ONIAM, tribunal judiciaire ou administratif, plainte pénale : ce guide vous explique comment choisir, dans quel délai agir, comment prouver une faute et comment se déroule la première consultation. Cabinet de Maître Ilan Guedj, avocat en dommage corporel à Marseille — intervention devant les juridictions de Marseille, Aix-en-Provence et toute la région PACA.
-Publié le 17 février 2026 · Mis à jour le 27 octobre 2026 16 min de lecture Maître Ilan Guedj
+Publié le 17 février 2026 · Mis à jour le 29 décembre 2026 16 min de lecture Maître Ilan Guedj
 Une question sur votre situation ? Premier échange gratuit et confidentiel.
 Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
 - Consultation gratuite
@@ -4244,6 +4246,7 @@ Objet : faire sanctionner pénalement le praticien. Plainte au procureur ou plai
 - → Mineur non émancipé ou majeur en tutelle : la prescription ne court pas ou est suspendue (article 2235 du code civil, applicable par le renvoi de l'article L. 1142-28). La curatelle n'est pas visée par ce texte.
 - → Demandes devant l'ONIAM, y compris celles fondées sur l'article L. 1221-14 relatif aux produits sanguins : le même délai de dix ans à compter de la consolidation (article L. 1142-28).
 - → Décès avant consolidation : Service-public indique que le délai de dix ans pour saisir la CCI court à compter du décès (fiche F13318).
+Pour savoir comment déposer la plainte, à qui l'adresser, et comment la distinguer d'une demande d'indemnisation, voir le guide porter plainte pour erreur médicale.
 Notre conseil : ne pas attendre la prescription pour agir. Plus le temps passe, plus les dossiers médicaux s'archivent (parfois illisiblement), plus les témoins deviennent introuvables et plus les souvenirs s'estompent. Une consultation gratuite précoce permet de préserver les preuves, de faire constater rapidement le préjudice par un médecin-recours, et d'engager les démarches dans le bon ordre — car parfois, l'ordre de saisine CCI / tribunal / plainte pénale est stratégique.
 ## 8. Les preuves indispensables pour monter votre dossier
 En matière de responsabilité médicale, la constitution du dossier de preuves est une étape cruciale. La charge de la preuve repose sur la victime pour les actes réalisés en dehors d'une hospitalisation. Elle est facilitée par la présomption légale pour les infections nosocomiales.
@@ -4321,6 +4324,8 @@ La première consultation est entièrement gratuite et sans engagement. Vous app
 Page service
 Avocat erreur médicale à Marseille
 Notre intervention, les 4 étapes du dossier, un cas obtenu
+Plainte
+Porter plainte pour erreur médicale : démarches et délais
 Infection nosocomiale
 Infection nosocomiale : qui vous indemnise, et comment ?
 Expertise
@@ -6390,6 +6395,132 @@ Piéton renversé — Agissez
 Renversé
 ## en tant que piéton ?
 Le principe de l'indemnisation est rarement discuté : tout se joue sur le chiffrage. Le cabinet n'intervient que pour les victimes.
+Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
+- Consultation gratuite
+- 0 € d'avance de frais
+- Honoraires au résultat
+- Réponse rapide
+Vous préférez écrire ? Formulaire de contact
+WhatsApp Appeler RDV
+
+---
+
+## Porter plainte pour erreur médicale : démarches et délais
+URL : https://ig-avocat.com/blog/porter-plainte-erreur-medicale
+
+Erreur médicale
+# Porter plainte pour erreur médicale : démarches et délais
+Publié le 29 décembre 2026 10 min de lecture Maître Ilan Guedj
+Une question sur votre situation ? Premier échange gratuit et confidentiel.
+Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
+- Consultation gratuite
+- 0 € d'avance de frais
+- Honoraires au résultat
+- Réponse rapide
+Porter plainte pour erreur médicale, au sens pénal, consiste à saisir le procureur de la République, sur place au commissariat ou à la gendarmerie, ou par courrier. Cette plainte vise une infraction. Elle ne remplace pas la demande d'indemnisation. Contre un hôpital, une clinique ou un médecin, l'action en responsabilité se prescrit en principe par dix ans à compter de la consolidation du dommage. Pour un délit, Service-public indique six ans à compter de l'acte médical, avec un point de départ qui peut être repoussé, par exemple au décès. Une plainte devant l'ordre des médecins ou la commission des usagers n'ouvre pas droit à des dommages et intérêts.
+Après des soins à l'hôpital, en clinique ou chez un médecin, beaucoup de victimes cherchent « comment porter plainte » alors que leur premier besoin est souvent d'être indemnisées. Les deux démarches existent. Elles n'ont ni le même destinataire, ni le même délai, ni le même effet.
+Ce guide explique comment porter plainte, contre qui, et dans quels délais. Il complète le guide erreur médicale : droits, délais et recours et la page avocat erreur médicale à Marseille. Il informe ; il ne remplace pas l'examen de votre dossier.
+## À retenir
+- →La plainte pénale et la demande d'indemnisation sont deux démarches distinctes. L'une ne fait pas courir l'autre à votre place.
+- →L'action en responsabilité contre un professionnel ou un établissement de santé se prescrit par dix ans à compter de la consolidation.
+- →Pour un délit, le délai pénal indiqué par Service-public est de six ans à compter de l'acte médical. Il peut partir plus tard, par exemple au décès.
+- →Une lettre à l'hôpital ne suspend pas, à elle seule, le délai de dix ans. La saisine de la CCI, elle, suspend la prescription jusqu'à la fin de la procédure.
+## Plainte, réclamation ou demande d'indemnisation ?
+Dans le langage courant, « porter plainte contre un hôpital » recouvre plusieurs démarches. Service-public les distingue.
+La demande d'indemnisation vise la réparation du préjudice. Selon l'établissement, elle se porte devant le tribunal administratif ou le tribunal judiciaire. Elle peut aussi passer par la commission de conciliation et d'indemnisation des accidents médicaux, la CCI. Le détail de ces voies est dans le guide sur les droits de la victime d'une erreur médicale.
+La plainte pénale porte à la connaissance du procureur des faits qui peuvent constituer une infraction. Service-public indique qu'en cas de faute ayant entraîné des blessures ou le décès, il est possible de déposer plainte devant le procureur de la République et de se constituer partie civile devant le tribunal correctionnel. L'acte mis en cause doit présenter une gravité : la fiche cite notamment la tromperie, l'exercice illégal de la médecine, les blessures ou l'homicide involontaire. Vous n'avez pas à qualifier vous-même l'infraction : il suffit de décrire les faits.
+La plainte ordinale et la saisine de la commission des usagers servent à exposer un litige. Elles ne permettent pas d'obtenir des dommages et intérêts. Une erreur de diagnostic, un retard de soins ou une infection ne justifient donc pas, à eux seuls, de choisir une seule de ces voies. Le choix dépend de ce que vous cherchez : une sanction, une indemnisation, ou les deux.
+## Demander le dossier médical avant d'écrire
+Le dossier médical est la première pièce à réunir. L'article L. 1111-7 du code de la santé publique donne à toute personne accès aux informations concernant sa santé, directement ou par l'intermédiaire d'un médecin qu'elle désigne. La communication intervient au plus tard dans les huit jours suivant la demande, et au plus tôt après un délai de réflexion de quarante-huit heures. Ce délai est porté à deux mois lorsque les informations datent de plus de cinq ans.
+La fiche Service-public F12210, vérifiée le 30 octobre 2026, précise que la demande s'adresse au professionnel de santé, ou au directeur de l'établissement qui détient le dossier. La consultation sur place est gratuite. Sont notamment communicables les résultats d'examen, les comptes rendus de consultation, d'intervention, d'exploration ou d'hospitalisation, les protocoles et prescriptions, les feuilles de surveillance et les correspondances entre professionnels.
+En cas de décès, les ayants droit, le concubin ou le partenaire de Pacs peuvent accéder au dossier pour connaître les causes de la mort, défendre la mémoire du défunt, ou faire valoir un droit, y compris une action en responsabilité médicale. Conservez une copie de votre demande et de la réponse. Joignez ensuite les certificats, arrêts de travail et justificatifs utiles à la plainte ou à la demande d'indemnisation.
+## Contre un hôpital public
+Les hôpitaux publics comprennent notamment les centres hospitaliers, les CHU et les hôpitaux d'instruction des armées. La fiche Service-public F10342, vérifiée le 14 septembre 2026, indique un délai de dix ans pour engager des poursuites, à compter de la consolidation du dommage.
+Pour l'indemnisation, il convient, dans la plupart des cas, de former d'abord une demande auprès de l'établissement. Si la réponse est négative, le tribunal administratif doit être saisi dans les deux mois qui suivent cette réponse. Ce délai de deux mois est un délai de recours. Il ne remplace pas le délai de dix ans.
+Une demande adressée à l'administration ne suspend pas et n'interrompt pas le délai de l'article L. 1142-28 : c'est ce qu'a jugé le Conseil d'État le 12 février 2020, n° 435498. Écrire à l'hôpital est souvent utile pour obtenir une réponse. Cette lettre ne met pas le compteur de dix ans en pause. La CCI peut être saisie, que l'établissement soit public ou privé. Sa saisine suspend les délais de prescription et de recours contentieux jusqu'au terme de la procédure.
+## Contre une clinique ou un médecin
+Pour une clinique, un établissement privé ou un médecin libéral, le tribunal judiciaire est compétent pour les demandes de dommages et intérêts. Service-public précise que l'assistance d'un avocat y est obligatoire. Le délai de dix ans à compter de la consolidation est le même que pour l'hôpital public.
+La CCI peut aussi être saisie. La démarche est gratuite et ne nécessite pas l'assistance d'un avocat. Selon la gravité, la procédure est une conciliation ou un règlement amiable. Les seuils, l'avis et l'offre sont expliqués dans le guide sur les droits de la victime. Ce guide-ci s'arrête à la question pratique : la CCI n'est pas une plainte pénale, et une plainte pénale n'est pas une saisine de la CCI.
+Si une action en justice est déjà en cours, Service-public demande d'en informer la CCI, et d'informer le juge de la saisine de la commission. Les deux démarches peuvent se croiser. Elles ne se confondent pas.
+Vous hésitez entre une plainte et une demande d'indemnisation ?
+Le destinataire et le délai ne sont pas les mêmes. Un premier échange gratuit permet de regarder votre situation avant d'écrire.
+Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
+- Consultation gratuite
+- 0 € d'avance de frais
+- Honoraires au résultat
+- Réponse rapide
+Vous préférez écrire ? Formulaire de contact
+## Comment porter plainte, concrètement
+La fiche Service-public F1435, vérifiée le 8 juillet 2026, décrit trois voies. Porter plainte est gratuit. Vous pouvez être accompagné d'un avocat.
+- →Sur place. Au commissariat de police ou à la gendarmerie de votre choix. Apportez les justificatifs, notamment le certificat médical. À la fin de l'audition, vous recevez un récépissé, et une copie de la plainte si vous la demandez.
+- →Par courrier. Au procureur de la République du tribunal judiciaire du lieu des faits ou du domicile de l'auteur. La lettre peut être simple ou recommandée. Le modèle officiel est la fiche R11469, vérifiée le 12 décembre 2025.
+- →En ligne. La plainte en ligne est réservée à certaines atteintes aux biens, lorsque l'auteur n'est pas connu. Une erreur médicale n'entre pas dans cette liste. Il faut alors se déplacer ou écrire au procureur.
+La lettre au procureur indique votre état civil et vos coordonnées, le récit daté et situé des faits, le nom de l'auteur s'il est connu, les témoins éventuels, et une description du dommage. Joignez les preuves : certificats médicaux, arrêts de travail, photographies, factures. Si vous ne connaissez pas l'auteur, ou si vous n'êtes pas sûr de son identité, la plainte peut être déposée contre X. Vous pouvez aussi viser une personne morale, par exemple un établissement.
+Le dépôt de plainte déclenche une enquête. À son issue, le procureur peut classer l'affaire, proposer une mesure alternative, ouvrir une information judiciaire, ou faire juger le suspect. Si vous vous constituez partie civile, l'auteur reconnu coupable peut aussi être condamné à réparer le préjudice. La plainte pénale ne garantit ni une poursuite, ni une indemnisation. Elle ne dispense pas de surveiller le délai de l'action en réparation.
+## Ordre des médecins et commission des usagers
+Une plainte devant l'ordre professionnel, par exemple le conseil de l'ordre des médecins, permet d'expliquer les faits reprochés à un praticien. Service-public le dit clairement : elle ne permet pas d'obtenir des dommages et intérêts.
+La commission des usagers existe dans chaque établissement. Elle peut être saisie d'un litige sur l'accueil et la prise en charge. Ce recours ne peut pas aboutir au versement d'indemnités. Ces deux démarches peuvent avoir un sens pour faire entendre une difficulté. Elles ne remplacent ni la demande d'indemnisation, ni la plainte pénale lorsque celle-ci est envisagée.
+## Les délais pour porter plainte et pour agir
+Deux compteurs coexistent. Les confondre est la principale source d'erreur.
+### Indemnisation
+Dix ans à compter de la consolidation du dommage, contre un professionnel ou un établissement public ou privé. Même délai pour les demandes d'indemnisation devant l'ONIAM visées par le texte.
+### Plainte pénale, pour un délit
+Six ans. Service-public indique, pour l'erreur médicale, un point de départ à l'acte médical, qui peut être repoussé, par exemple à la date du décès.
+L'article L. 1142-28 du code de la santé publique dispose que les actions tendant à mettre en cause la responsabilité des professionnels de santé ou des établissements de santé publics ou privés, à l'occasion d'actes de prévention, de diagnostic ou de soins, se prescrivent par dix ans à compter de la consolidation du dommage. Le texte vise aussi les demandes d'indemnisation formées devant l'ONIAM dans les cas qu'il énumère. Il rend applicable le titre XX du livre III du code civil, sauf son chapitre II.
+La consolidation est l'état de santé stabilisé, lorsque la lésion n'est plus susceptible d'évoluer à court terme. Tant que cet état n'est pas atteint, le délai de dix ans n'a en principe pas commencé à courir. En l'absence de consolidation avant le décès, la fiche Service-public F13318, vérifiée le 13 mars 2026, indique que le délai de dix ans pour saisir la CCI court à compter du décès.
+L'article L. 1142-7 prévoit que la saisine de la CCI suspend les délais de prescription et de recours contentieux jusqu'au terme de la procédure. La suspension n'est pas un nouveau délai de dix ans : elle arrête le cours du délai pendant la procédure, puis le délai reprend.
+Pour la plainte pénale, l'article 8 du code de procédure pénale dispose que l'action publique des délits se prescrit par six années révolues à compter du jour où l'infraction a été commise. Service-public, dans la fiche sur l'hôpital et la clinique, applique ce délai de six ans à compter de l'acte médical en cause, et précise que le point de départ peut être repoussé, par exemple à la date du décès de la victime. La fiche générale sur la plainte rappelle que le délai commence en principe le jour de l'infraction, et que certains délais sont allongés, notamment pour des infractions commises sur un mineur. Si les faits sont prescrits, la plainte ne peut plus aboutir.
+L'article 2235 du code civil prévoit que la prescription ne court pas ou est suspendue contre les mineurs non émancipés et les majeurs en tutelle. La curatelle n'est pas visée par ce texte. Pour un mineur, le représentant légal saisit la CCI. Le représentant légal exerce aussi, en principe, le droit d'accès au dossier, sous les réserves prévues pour le mineur.
+Le délai de six ans de la plainte pénale peut donc être plus court que le délai de dix ans de l'indemnisation, et il ne part pas du même jour. Attendre la consolidation pour toute démarche pénale peut faire perdre la plainte, alors que l'action en réparation resterait ouverte. À l'inverse, une plainte déposée à temps ne prolonge pas, à elle seule, le délai de dix ans. En cas de doute sur la date, le plus sûr est de faire vérifier le point de départ avant d'écrire.
+## À Marseille
+À Marseille, la plainte peut être déposée dans un commissariat ou une gendarmerie, ou adressée au procureur de la République près le tribunal judiciaire compétent. La demande d'indemnisation suit ensuite la juridiction de l'établissement : tribunal administratif pour un hôpital public, tribunal judiciaire pour une clinique ou un médecin. Le cabinet de Maître Ilan Guedj, avocat au barreau de Marseille, est situé au 16 rue Breteuil, 13001 Marseille. Son activité est exclusivement consacrée au dommage corporel. Il défend uniquement des victimes. Le premier échange est gratuit et sans engagement. Le dossier peut aussi être étudié à distance. La page erreur médicale présente ce domaine d'intervention.
+Parler à un avocat
+Premier échange gratuit, 0 € d'avance. Le cabinet défend uniquement les victimes.
+Écrire au cabinet
+## Questions fréquentes
+### Comment porter plainte pour erreur médicale ?
+La plainte pénale se dépose au commissariat ou à la gendarmerie, ou par courrier au procureur de la République du lieu des faits ou du domicile de l'auteur. Elle est gratuite. Joignez les preuves, notamment le certificat médical et, si vous l'avez, le dossier médical. La plainte en ligne ne concerne pas l'erreur médicale. Cette plainte ne remplace pas la demande d'indemnisation.
+### Quel est le délai pour porter plainte contre un hôpital ?
+Pour une plainte pénale visant un délit, Service-public indique six ans à compter de l'acte médical, avec un point de départ qui peut être repoussé, par exemple au décès. L'action en indemnisation contre l'hôpital se prescrit, elle, par dix ans à compter de la consolidation. Contre un hôpital public, le tribunal administratif doit en principe être saisi dans les deux mois d'une réponse négative à la demande préalable.
+### Erreur médicale : combien de temps pour porter plainte ?
+Le délai dépend de la démarche. La plainte pénale pour un délit suit le délai de six ans. La demande d'indemnisation suit le délai de dix ans à compter de la consolidation. Si l'état n'était pas consolidé avant le décès, Service-public indique que le délai de dix ans pour saisir la CCI court à compter du décès. Une plainte à l'ordre ou à la commission des usagers n'a pas pour objet l'indemnisation.
+### Faut-il porter plainte pour être indemnisé après une erreur médicale ?
+Non. L'indemnisation se demande par la CCI, ou devant le tribunal administratif ou le tribunal judiciaire selon l'établissement. La plainte pénale vise une éventuelle infraction. Elle peut, si vous vous constituez partie civile, conduire aussi à une réparation, mais elle n'est pas le préalable obligatoire de l'indemnisation.
+### Contre qui agir : l'hôpital, la clinique ou le médecin ?
+Cela dépend de qui a réalisé les soins et du statut de l'établissement. L'hôpital public relève en principe du tribunal administratif, après une demande préalable dans la plupart des cas. La clinique et le médecin libéral relèvent du tribunal judiciaire, où l'avocat est obligatoire. La plainte pénale peut viser une personne ou un établissement, ou être déposée contre X si l'auteur n'est pas identifié.
+### Une plainte à l'ordre des médecins permet-elle d'être indemnisé ?
+Non. Service-public indique qu'une plainte devant les ordres professionnels permet d'expliquer les faits reprochés à un praticien, mais ne permet pas d'obtenir des dommages et intérêts. La commission des usagers de l'établissement ne peut pas non plus aboutir au versement d'indemnités.
+## Avant d'écrire au procureur ou à l'hôpital
+Réunir le dossier, distinguer la plainte de la demande d'indemnisation, et vérifier le délai évite une démarche adressée au mauvais destinataire. Vous pouvez écrire au cabinet ou lire la page erreur médicale. Le premier échange est gratuit et sans engagement.
+## Sources
+- Service-public, préjudice à l'hôpital ou en clinique, fiche F10342, vérifiée le 14 septembre 2026
+- Service-public, saisir la CCI, fiche F13318, vérifiée le 13 mars 2026
+- Service-public, porter plainte, fiche F1435, vérifiée le 8 juillet 2026
+- Service-public, porter plainte auprès du procureur, fiche R11469, vérifiée le 12 décembre 2025
+- Service-public, dossier médical, fiche F12210, vérifiée le 30 octobre 2026
+- Code de la santé publique, article L. 1142-28, article L. 1142-7, article L. 1111-7
+- Code de procédure pénale, article 8
+- Code civil, article 2235
+- Conseil d'État, 12 février 2020, n° 435498
+## Articles liés
+Erreur médicale
+Erreur médicale : droits, délais et recours
+Page service
+Avocat erreur médicale à Marseille
+Infection
+Infection nosocomiale : qui vous indemnise ?
+Expertise
+Expertise médicale judiciaire ou amiable ?
+### Consultation gratuite
+Analysez votre dossier avec un avocat en dommage corporel. 0€ d'avance.
+WhatsApp 06 63 46 59 84 Prendre rendez-vous
+Consultation gratuite · Honoraires au résultat
+Nos domaines
+Accident de la route Erreur médicale Agression Accident de la vie Accident de moto Piéton et cycliste Bouches-du-Rhône
+En parler
+Plainte ou indemnisation :
+## le destinataire n'est pas le même
+Avant d'écrire au procureur ou à l'hôpital, le cabinet regarde votre situation avec vous, gratuitement et sans engagement.
 Appeler le 06 63 46 59 84 WhatsApp Prendre rendez-vous
 - Consultation gratuite
 - 0 € d'avance de frais

@@ -201,6 +201,7 @@ BLOG = {
     "enfant-victime-accident-indemnisation": ("Votre enfant a été blessé dans un accident&nbsp;?", "Son indemnisation doit tenir compte de toute sa vie future. Faites le point gratuitement avec un avocat qui défend uniquement les victimes."),
     "etapes-indemnisation-accident-route": ("Vous ne savez pas à quelle étape en est votre dossier&nbsp;?", "Faites le point gratuitement : un avocat qui défend uniquement les victimes vous explique les prochaines échéances."),
     "erreur-medicale-droits-victime": ("Vous pensez avoir été victime d'une erreur médicale&nbsp;?", "CCI, ONIAM ou tribunal&nbsp;: faites examiner gratuitement votre situation avant de choisir la procédure."),
+    "porter-plainte-erreur-medicale": ("Vous hésitez entre une plainte et une demande d'indemnisation&nbsp;?", "Le destinataire et le délai ne sont pas les mêmes. Un premier échange gratuit permet de regarder votre situation avant d'écrire."),
     "expertise-medicale-judiciaire": ("Vous êtes convoqué à une expertise médicale&nbsp;?", "Amiable ou judiciaire, une expertise se prépare en amont. Parlons-en gratuitement avant la date."),
     "faute-conducteur-victime-indemnisation": ("L'assureur invoque votre faute de conducteur&nbsp;?", "Une faute ne prive pas automatiquement de toute indemnisation. Faites vérifier gratuitement la position de l'assureur."),
     "garantie-accidents-de-la-vie-indemnisation": ("Votre assureur oppose un seuil ou une offre&nbsp;?", "Le contrat, le taux d'invalidité et l'expertise se lisent ensemble. Un premier échange gratuit permet de regarder votre dossier."),
@@ -598,7 +599,7 @@ ROUTE_SANS_DOSSIER = {
 }
 MEDICAL_SLUGS = {
     "erreur-medicale-droits-victime", "infection-nosocomiale-indemnisation",
-    "oniam-referentiel-tribunal-alea-therapeutique",
+    "oniam-referentiel-tribunal-alea-therapeutique", "porter-plainte-erreur-medicale",
 }
 
 FALLBACKS = {
